@@ -21,8 +21,11 @@ High-occupancy toll lanes; disabled veteran license plates. Provides that, on In
 === History ===
 * '''01/01/24  House:''' Prefiled and ordered printed; offered 01/10/24 24102704D
 * '''01/01/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+com+H19 Referred to Committee on Transportation]
+* '''01/16/24  House:''' 01/16/24  [[https://lis.virginia.gov/cgi-bin/legp604.exe?241+sub+H19002 House: Assigned Transportation sub: Transportation Infrastructure and Funding]]
 
 == Impact Statement ==
+
+This bill, [https://lis.virginia.gov/cgi-bin/legp604.exe?241+oth+HB135F122+PDF HB135], has a fiscal impact statement.
 
 1. '''Bill Number:''' HB 135
 
