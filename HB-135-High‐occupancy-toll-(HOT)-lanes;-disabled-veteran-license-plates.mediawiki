@@ -110,3 +110,15 @@ As used in this chapter, unless the context requires a different meaning:
 '''"Photo-enforcement system"''' means a sensor installed in conjunction with a toll collection device to detect the presence of a vehicle that automatically produces one or more photographs, one or more microphotographs, a videotape, or other recorded images of each vehicle's license plate at the time it is detected by the toll collection device.
 
 '''"Unauthorized vehicle"''' means a motor vehicle that is restricted from use of the HOT lanes pursuant to subdivision 4 a of § [[http://law.lis.virginia.gov/vacode/33.2-503|33.2-503]] or does not meet the high-occupancy requirement and indicates with its electronic toll collection device that it meets the applicable high-occupancy requirements.
+
+== Opening Statement ==
+
+=== House Subcommittee Statement ===
+
+=== House Committee Statement ===
+
+=== Floor Statement ===
+
+=== Senate Subcommittee Statement ===
+
+=== Senate Committee Statement ===
