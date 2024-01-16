@@ -114,11 +114,18 @@ As used in this chapter, unless the context requires a different meaning:
 == Opening Statement ==
 
 === House Subcommittee Statement ===
+n/a
 
 === House Committee Statement ===
+n/a
 
 === Floor Statement ===
+n/a
 
 === Senate Subcommittee Statement ===
+n/a
 
 === Senate Committee Statement ===
+n/a
+
+==
