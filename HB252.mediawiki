@@ -1,0 +1,51 @@
+= HB 252 Sickle cell disease; statewide registry created, collection of disease case information, report. =
+
+== Overview ==
+
+=== Summary as Introduced ===
+Sickle cell disease; statewide registry; collection of sickle cell disease case information; penalties; notification; annual report. Creates a statewide registry of sickle cell disease patients to be maintained by the State Health Commissioner. The bill establishes: (i) standards and selection criteria for the collection of sickle cell disease information; (ii) penalties for unauthorized use of data from such registry; and (iii) notice requirements for patients whose personal identifying information has been submitted to such registry. The bill allows patients diagnosed with sickle cell disease to self-report information to the sickle cell disease registry. Under the bill, a patient has the right to opt out of having his information reported to the statewide sickle cell disease registry. The bill also directs the Commissioner to submit an annual report of the information obtained from the sickle cell disease registry to the Governor and the General Assembly by December 1 of each year.
+
+=== Patrons ===
+
+==== House Patrons ====
+*Joshua G. Cole (chief patron)
+
+==== Senate Patrons ====
+*None
+
+=== Full Text ===
+'''01/04/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB252 Prefiled and ordered printed; offered 01/10/24 24104509D] [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB252+pdf PDF]
+
+=== History ===
+* '''01/04/24  House:''' Prefiled and ordered printed; offered 01/10/24 24104509D
+* '''01/04/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+com+H24 Referred to Committee on Health and Human Services]
+* '''01/15/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+sub+H24001 01/16/24  House: Assigned sub: Health]
+
+== Impact Statement ==
+
+No fiscal impact statement is currently available.
+
+== Language ==
+
+The language of [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB252 HB252] can be viewed here.
+
+== Opening Statement ==
+
+=== House Subcommittee Statement ===
+n/a
+
+=== House Committee Statement ===
+n/a
+
+=== Floor Statement ===
+n/a
+
+=== Senate Subcommittee Statement ===
+n/a
+
+=== Senate Committee Statement ===
+n/a
+
+== Support and Opposition ==
+
+No support or opposition is currently noted.
