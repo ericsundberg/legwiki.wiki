@@ -1,0 +1,66 @@
+= HB 135 High-occupancy toll (HOT) lanes; disabled veteran license plates =
+'''Introduced by:''' Joshua G. Cole | '''All patrons''' | '''Notes''' | '''Add to my profiles'''
+
+== Overview ==
+
+=== Summary as Introduced ===
+High-occupancy toll lanes; disabled veteran license plates. Provides that, on Interstate 95, vehicles displaying a disabled veteran license plate meet the high-occupancy requirement for high-occupancy toll lanes, regardless of the number of occupants in the vehicle.
+
+=== Full Text ===
+'''01/01/24  House:''' Prefiled and ordered printed; offered 01/10/24 24102704D [https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB135 PDF]
+
+=== History ===
+* '''01/01/24  House:''' Prefiled and ordered printed; offered 01/10/24 24102704D
+* '''01/01/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+com+H19 Referred to Committee on Transportation]
+
+== Impact Statement ==
+
+1. '''Bill Number:''' HB 135
+
+'''House of Origin''' {| class="wikitable"
+|-
+! Stage !! Status
+|-
+| Introduced || ✔
+|-
+| Substitute || 
+|-
+| Engrossed ||
+|}
+
+
+'''Second House''' {| class="wikitable"
+|-
+! Stage !! Status
+|-
+| In Committee ||
+|-
+| Substitute ||
+|-
+| Enrolled ||
+|}
+
+2. '''Patron:''' Cole
+
+3. '''Committee:''' Transportation
+
+4. '''Title:''' High-occupancy toll lanes; disabled veteran license plates.
+
+5. '''Summary:'''
+Provides that, on Interstate 95, vehicles displaying a disabled veteran license plate meet the high-occupancy requirement for high-occupancy toll lanes, regardless of the number of occupants in the vehicle.
+'''Budget Amendment Necessary:''' No.
+
+7. '''Fiscal Impact Estimates:''' Preliminary. See item 8.
+
+8. '''Fiscal Implications:'''
+It is anticipated that this will not have a state fiscal impact to the Virginia Department of Transportation.
+
+9. '''Specific Agency or Political Subdivisions Affected:''' Virginia Department of Transportation.
+
+10. '''Technical Amendment Necessary:''' No.
+
+11. '''Other Comments:''' None.
+
+
+
+
