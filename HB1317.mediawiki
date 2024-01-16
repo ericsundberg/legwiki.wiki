@@ -3,88 +3,42 @@
 == Overview ==
 
 === Summary as Introduced ===
-High-occupancy toll lanes; disabled veteran license plates. Provides that, on Interstate 95, vehicles displaying a disabled veteran license plate meet the high-occupancy requirement for high-occupancy toll lanes, regardless of the number of occupants in the vehicle.
+Public schools; transfer and management of scholastic records; disclosure of information in court notices; transfer of disciplinary records; requirements. Requires the superintendent of any school division to, upon receiving notification of the disposition in a delinquency case concerning a student who is not enrolled in such school division, forward such notification to the superintendent of the school division where such student is enrolled or where such student intends to enroll, as evidenced by the receipt of a request from the other school division for such student's scholastic records. Current law only permits the superintendent of any such school division to forward such notification to the superintendent of the school division in which the student is currently enrolled. The bill also requires a copy of the complete student disciplinary records of any student transferring from one school division to another to be transferred to the school division to which such student is transferring, upon request from such school division.
 
 === Patrons ===
 
 ==== House Patrons ====
 *Joshua G. Cole (chief patron)
-*Candi Mundon King (chief co-patron)
-*Rozia A. Henson, Jr.
 
 ==== Senate Patrons ====
 *None
 
 === Full Text ===
-'''01/01/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB135 Prefiled and ordered printed; offered 01/10/24 24102704D] [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB135+pdf PDF]
+'''01/01/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB1317 01/10/24  House: Presented and ordered printed 24104683D] [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB1317+pdf PDF]
 
 === History ===
-* '''01/01/24  House:''' Prefiled and ordered printed; offered 01/10/24 24102704D
-* '''01/01/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+com+H19 Referred to Committee on Transportation]
+* '''01/10/24  House:''' Presented and ordered printed 24104683D
+* '''01/10/24  House:''' Committee Referral Pending
 
 == Impact Statement ==
 
-1. '''Bill Number:''' HB 135
-
-'''House of Origin''' {| class="wikitable"
-|-
-! Stage !! Status
-|-
-| Introduced || ✔
-|-
-| Substitute || 
-|-
-| Engrossed ||
-|}
-
-
-'''Second House''' {| class="wikitable"
-|-
-! Stage !! Status
-|-
-| In Committee ||
-|-
-| Substitute ||
-|-
-| Enrolled ||
-|}
-
-2. '''Patron:''' Cole
-
-3. '''Committee:''' Transportation
-
-4. '''Title:''' High-occupancy toll lanes; disabled veteran license plates.
-
-5. '''Summary:'''
-Provides that, on Interstate 95, vehicles displaying a disabled veteran license plate meet the high-occupancy requirement for high-occupancy toll lanes, regardless of the number of occupants in the vehicle.
-'''Budget Amendment Necessary:''' No.
-
-7. '''Fiscal Impact Estimates:''' Preliminary. See item 8.
-
-8. '''Fiscal Implications:'''
-It is anticipated that this will not have a state fiscal impact to the Virginia Department of Transportation.
-
-9. '''Specific Agency or Political Subdivisions Affected:''' Virginia Department of Transportation.
-
-10. '''Technical Amendment Necessary:''' No.
-
-11. '''Other Comments:''' None.
+None fiscal impact statement is available at this time.
 
 == Language ==
 
-24102704D
+24104683D
 
-'''HOUSE BILL NO. 135'''
+'''HOUSE BILL NO. 1317'''
 
 Offered January 10, 2024
 
 Prefiled January 1, 2024
 
-''A BILL to amend and reenact § [[http://law.lis.virginia.gov/vacode/33.2-500|33.2-500]] of the Code of Virginia, relating to high-occupancy toll lanes; disabled veteran license plates.''
+''A BILL to amend and reenact § [[http://law.lis.virginia.gov/vacode/16.1-305.1|16.1-305.1]] and [[http://law.lis.virginia.gov/vacode/22.1-289|22.1-289]]of the Code of Virginia, relating to public schools; transfer and management of scholastic records; disclosure of information in court notices; transfer of disciplinary records; requirements.''
 ----------
-Patrons-- Cole, Mundon King and Henson
+Patron-- Cole
 ----------
-Referred to Committee on Transportation
+Committee Referral Pending
 ----------
 
 '''Be it enacted by the General Assembly of Virginia:'''
