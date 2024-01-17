@@ -66,7 +66,50 @@ Board of Counseling; licensure of professional counselors without examination. A
 
 This bill has a [https://lis.virginia.gov/cgi-bin/legp604.exe?241+oth+HB426F122+PDF fiscal impact statement].
 
+1. '''Bill Number:''' HB426
 
+'''House of Origin''' {| class="wikitable"
+|-
+! Stage !! Status
+|-
+| Introduced || ✔
+|-
+| Substitute || 
+|-
+| Engrossed ||
+|}
+
+
+'''Second House''' {| class="wikitable"
+|-
+! Stage !! Status
+|-
+| In Committee ||
+|-
+| Substitute ||
+|-
+| Enrolled ||
+|}
+
+2. '''Patron:''' Cole
+
+3. '''Committee:''' Committee Referral Pending
+
+4. '''Title:''' Board of Counseling; licensure of professional counselors without examination.
+
+5. '''Summary:''' Allows the Board of Counseling to issue a license to practice as a professional counselor without examination to an applicant seeking initial licensure or renewal of such license and who satisfies all other education, experience, and fitness to practice requirements set forth in regulation and who is qualified to practice professional counseling.
+
+6. '''Budget Amendment Necessary:''' No.
+
+7. '''Fiscal Impact Estimates:''' Preliminary
+
+8. '''Fiscal Implications:''' No fiscal impact
+
+9. '''Specific Agency or Political Subdivisions Affected:''' Department of Health Professions
+
+10. '''Technical Amendment Necessary:''' No
+
+11. '''Other Comments:'''
 
 == Language ==
 
