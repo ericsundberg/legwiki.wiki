@@ -66,9 +66,56 @@ Campaign finance; prohibited contributions to candidates. Prohibits candidates, 
 
 This bill has a [https://lis.virginia.gov/cgi-bin/legp604.exe?241+oth+HB190F122+PDF fiscal impact statement].
 
+1. '''Bill Number:''' HB 190
+
+'''House of Origin''' {| class="wikitable"
+|-
+! Stage !! Status
+|-
+| Introduced || ✔
+|-
+| Substitute || 
+|-
+| Engrossed ||
+|}
+
+
+'''Second House''' {| class="wikitable"
+|-
+! Stage !! Status
+|-
+| In Committee ||
+|-
+| Substitute ||
+|-
+| Enrolled ||
+|}
+
+2. '''Patron:''' Cole
+
+3. '''Committee:''' Committee Referral Pending
+
+4. '''Title:''' Campaign finance; prohibited contributions to candidates.
+
+5. '''Summary:'''
+Prohibits candidates, campaign committees, and political committees from soliciting or accepting contributions from any public utility, as defined in the bill, and prohibits any public utility or any political committee established by such public utility from making any such contribution. 
+
+6. '''Budget Amendment Necessary:''' No.
+
+7. '''Fiscal Impact Estimates:''' Preliminary; no state fiscal impact.
+
+8. '''Fiscal Implications:'''
+ The proposed legislation is not expected to have a state fiscal impact
+
+9. '''Specific Agency or Political Subdivisions Affected:''' Virginia Department of Elections and State Board of Elections. 
+
+10. '''Technical Amendment Necessary:''' No.
+
+11. '''Other Comments:''' This bill is a companion to SB326.
+
 == Language ==
 
-The language of [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB440 HB440] can be viewed here.
+The language of [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB190 HB190] can be viewed here.
 
 == Opening Statement ==
 
