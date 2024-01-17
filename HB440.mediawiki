@@ -1,0 +1,93 @@
+= HB 440 Candidates for office; electronic filing of forms, petitions, and notifications. =
+
+== Status ==
+{| class="wikitable" cellspacing="0" cellpadding="0" style="min-height: 20px;"
+|-
+| colspan="6" | House
+| colspan="6" | Senate
+| rowspan="3" | Conference
+| rowspan="3" | Governor
+|-
+| colspan="3" | Committee
+| colspan="3" | Floor
+| colspan="3" | Committee
+| colspan="3" | Floor
+|-
+| Docketed
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+| Docketed
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+|-
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|}
+
+== Overview ==
+
+=== Summary as Introduced ===
+Elections; candidates for office; electronic filing of forms, petitions, and notifications with Department of Elections. The bill requires the Department of Elections to develop and implement an online filing system to accept any form, petition, or notification filed by electronic means by a party official or candidate. The bill requires the State Board of Elections to develop standards for the electronic preparation, production, submission, and transmittal of all forms required of party officials and candidates. The bill also requires the State Board to prescribe all candidate and party forms in both paper and electronic formats. The bill allows for the collection of petition signatures by electronic means and provides formal requirements for signatures on electronic petitions. The bill makes technical amendments to provide uniformity in requirements for all such electronic filings.
+
+=== Patrons ===
+
+==== House Patrons ====
+* Joshua G. Cole (chief patron)
+* Adele Y. McClure (chief co-patron)
+
+==== Senate Patrons ====
+*None
+
+=== Full Text ===
+'''01/08/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB440 Prefiled and ordered printed; offered 01/10/24 24101121D] [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB440+pdf PDF]
+
+=== History ===
+* '''01/08/24  House:''' Prefiled and ordered printed; offered 01/10/24 24101121D
+* '''01/08/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+com+H18 Referred to Committee on Privileges and Elections]
+
+== Impact Statement ==
+
+No fiscal impact statement is currently available.
+
+== Language ==
+
+The language of [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB440 HB440] can be viewed here.
+
+== Opening Statement ==
+
+=== House Subcommittee Statement ===
+n/a
+
+=== House Committee Statement ===
+n/a
+
+=== Floor Statement ===
+n/a
+
+=== Senate Subcommittee Statement ===
+n/a
+
+=== Senate Committee Statement ===
+n/a
+
+== Support and Opposition ==
+
+No support or opposition is currently noted.
