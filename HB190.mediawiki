@@ -1,4 +1,4 @@
-= HB 440 Candidates for office; electronic filing of forms, petitions, and notifications. =
+= HB 190 Campaign finance; prohibited contributions to candidates. =
 
 == Status ==
 {| class="wikitable" cellspacing="0" cellpadding="0" style="min-height: 20px;"
@@ -45,27 +45,26 @@
 == Overview ==
 
 === Summary as Introduced ===
-Elections; candidates for office; electronic filing of forms, petitions, and notifications with Department of Elections. The bill requires the Department of Elections to develop and implement an online filing system to accept any form, petition, or notification filed by electronic means by a party official or candidate. The bill requires the State Board of Elections to develop standards for the electronic preparation, production, submission, and transmittal of all forms required of party officials and candidates. The bill also requires the State Board to prescribe all candidate and party forms in both paper and electronic formats. The bill allows for the collection of petition signatures by electronic means and provides formal requirements for signatures on electronic petitions. The bill makes technical amendments to provide uniformity in requirements for all such electronic filings.
+Campaign finance; prohibited contributions to candidates. Prohibits candidates, campaign committees, and political committees from soliciting or accepting contributions from any public utility, as defined in the bill, and prohibits any public utility or any political committee established by such public utility from making any such contribution.
 
 === Patrons ===
 
 ==== House Patrons ====
 * Joshua G. Cole (chief patron)
-* Adele Y. McClure (chief co-patron)
 
 ==== Senate Patrons ====
 *None
 
 === Full Text ===
-'''01/08/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB440 Prefiled and ordered printed; offered 01/10/24 24101121D] [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB440+pdf PDF]
+'''01/03/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB190 Prefiled and ordered printed; offered 01/10/24 24103456D] [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB190+pdf PDF]
 
 === History ===
-* '''01/08/24  House:''' Prefiled and ordered printed; offered 01/10/24 24101121D
-* '''01/08/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+com+H18 Referred to Committee on Privileges and Elections]
+* '''01/03/24  House:''' Prefiled and ordered printed; offered 01/10/24 24103456D
+* '''01/03/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+com+H18 Referred to Committee on Privileges and Elections]
 
 == Impact Statement ==
 
-No fiscal impact statement is currently available.
+This bill has a [https://lis.virginia.gov/cgi-bin/legp604.exe?241+oth+HB190F122+PDF fiscal impact statement].
 
 == Language ==
 
