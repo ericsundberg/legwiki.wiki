@@ -104,8 +104,7 @@ Prohibits candidates, campaign committees, and political committees from solicit
 
 7. '''Fiscal Impact Estimates:''' Preliminary; no state fiscal impact.
 
-8. '''Fiscal Implications:'''
- The proposed legislation is not expected to have a state fiscal impact
+8. '''Fiscal Implications:''' The proposed legislation is not expected to have a state fiscal impact
 
 9. '''Specific Agency or Political Subdivisions Affected:''' Virginia Department of Elections and State Board of Elections. 
 
