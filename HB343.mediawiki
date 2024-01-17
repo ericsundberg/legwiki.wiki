@@ -13,13 +13,13 @@
 | colspan="3" | Committee
 | colspan="3" | Floor
 |-
-| Referred
+| Docketed
 | Subcommittee
 | Committee
 | 1st
 | 2nd
 | 3rd
-| Referred
+| Docketed
 | Subcommittee
 | Committee
 | 1st
