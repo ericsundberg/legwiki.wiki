@@ -76,8 +76,7 @@ authorizes both activities.
 
 7. '''Fiscal Impact Estimates:''' Indeterminate. See item 8.
 
-8. '''Fiscal Implications:'''
- As introduced, the SCC may need to hire additional staff to process
+8. '''Fiscal Implications:''' As introduced, the SCC may need to hire additional staff to process
 license applications, perform examinations, receive complaints, oversee enforcement, and
 handle administrative support duties based on the expanded scope of Chapter 19, Title 6.2 of
 the Code of Virginia. However, the SCC does not have sufficient data to reliably estimate
