@@ -74,7 +74,26 @@ The language of [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB537 HB53
 == Opening Statement ==
 
 === House Subcommittee Statement ===
-n/a
+
+<blockquote>
+Thank you, [Mr./Mrs. Chair],
+<br><br>
+HB537 establishes the Home Visiting Program within the Department of Social Services with the primary objective of providing support to pregnant individuals and parents with young children who face heightened risks and barriers in achieving positive maternal and child health outcomes. The bill mandates that the Department operate in accordance with the Virginia Plan for Home Visiting, as established by [https://www.earlyimpactva.org/about-eiv Early Impact Virginia], a consortium comprising both governmental and private entities.
+<br><br>
+This legislation will:
+<br><br>
+* Promote the health and well-being of pregnant individuals and parents.
+* Enhance the health and development of infants and children.
+* Strengthen family functioning.
+* Facilitate school readiness.
+* Reduce instances of child abuse and neglect.
+* Promote economic mobility.
+* Cultivate resilient and supportive communities.
+<br>
+Furthermore, the bill obligates the Department to report biennially to the Governor and the General Assembly on the outcomes achieved for Program participants, although these reports will contain only nonidentifying information.
+<br><br>
+Thank you.
+</blockquote>
 
 === House Committee Statement ===
 n/a
