@@ -78,7 +78,51 @@ The language of [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB537 HB53
 <blockquote>
 Thank you, Mrs. Chair,
 <br><br>
-HB537 establishes the Home Visiting Program within the Department of Social Services with the primary objective of providing support to pregnant individuals and parents with young children who face heightened risks and barriers in achieving positive maternal and child health outcomes. The bill mandates that the Department operate in accordance with the [https://www.earlyimpactva.org/virginias-strategic-growth-plan Virginia Plan for Home Visiting], as established by [https://www.earlyimpactva.org/about-eiv Early Impact Virginia], a group comprised of both governmental and private entities working to ensure all pregnant and parenting families have access to home visiting.
+There is an amendment to this bill as provided by the Department of Social Services. This should be available on LIS and additionally paper copies were provided to your offices earlier today.
+<br><br>
+1. Page 1, Introduced, Line 26, after The Program <br>
+Strike <br>shall operate in accordance with<br>Insert <br>may utilize <br>2. Page 1, Introduced, line 27, after Early Impact Virginia <br>
+ 
+
+Insert 
+
+ <br>
+
+                As guidance for the operation of the Program 
+
+ 
+<br>
+ 
+
+2. Page 1, Introduced, line 27, after The Program 
+ <br>
+
+Strike 
+
+      <br>          shall 
+
+ <br>
+
+Insert 
+<br>
+                may 
+
+ <br>
+
+3. Page 1, Introduced, line 28, after data reporting <br>
+ 
+<br>
+Strike 
+<br>
+With Early Impact Virginia for all home visiting models within the Virginia Plan for Home Visiting 
+<br>
+4. Page 1, Introduced, line 40, after meaningful services. 
+<br>
+Strike 
+<br>
+The Program shall determine such funding allocation in collaboration with Early Impact Virginia, state agencies, and any other relevant stakeholders. 
+<br>
+HB537 establishes the Home Visiting Program within the Department of Social Services with the primary objective of providing support to pregnant individuals and parents with young children who face heightened risks and barriers in achieving positive maternal and child health outcomes. The bill mandates that the Department may utilize the standards set out by the [https://www.earlyimpactva.org/virginias-strategic-growth-plan Virginia Plan for Home Visiting], as established by [https://www.earlyimpactva.org/about-eiv Early Impact Virginia], a group comprised of both governmental and private entities working to ensure all pregnant and parenting families have access to home visiting.
 <br><br>
 This legislation will:
 <br><br>
