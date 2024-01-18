@@ -94,7 +94,7 @@ Insert
 <br>
  
 
-2. Page 1, Introduced, line 27, after The Program 
+3. Page 1, Introduced, line 27, after The Program 
  <br>
 
 Strike 
@@ -109,18 +109,19 @@ Insert
 
  <br>
 
-3. Page 1, Introduced, line 28, after data reporting <br>
+4. Page 1, Introduced, line 28, after data reporting <br>
  
 <br>
 Strike 
 <br>
 With Early Impact Virginia for all home visiting models within the Virginia Plan for Home Visiting 
 <br>
-4. Page 1, Introduced, line 40, after meaningful services. 
+5. Page 1, Introduced, line 40, after meaningful services. 
 <br>
 Strike 
 <br>
 The Program shall determine such funding allocation in collaboration with Early Impact Virginia, state agencies, and any other relevant stakeholders. 
+<br>
 <br>
 HB537 establishes the Home Visiting Program within the Department of Social Services with the primary objective of providing support to pregnant individuals and parents with young children who face heightened risks and barriers in achieving positive maternal and child health outcomes. The bill mandates that the Department may utilize the standards set out by the [https://www.earlyimpactva.org/virginias-strategic-growth-plan Virginia Plan for Home Visiting], as established by [https://www.earlyimpactva.org/about-eiv Early Impact Virginia], a group comprised of both governmental and private entities working to ensure all pregnant and parenting families have access to home visiting.
 <br><br>
