@@ -75,6 +75,40 @@ The language of [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB658 HB65
 
 The language of the [https://docs.google.com/document/d/1nPOtTYpUgbTgsmSBwE3Aj5w5ZKyIW7Sy7VsO_JbbKh8/edit substitute].
 
+== Talking Points ==
+
+TALKING POINTS FOR HB658 SUBSTITUTE:
+New language
+This bill would allow a political party to use Ranked Choice Voting in any state-run primary election for legislative, statewide, or federal office.
+
+<poem>
+C. Primary elections for federal or statewide office or any office in the General Assembly may be conducted by ranked choice voting pursuant to this section. The decision to conduct a primary by ranked choice voting shall be made by the party for which the primary is being held. The party shall indicate this decision in its notice to the State Board of the adoption of a direct primary pursuant to § 24.2-516. The notice shall specify for each federal or statewide office or any office in the General Assembly for which a direct primary has been adopted whether or not such primary shall be conducted by ranked choice voting.
+RCV would not apply in races with only 2 candidates.
+</poem>
+
+In crowded primary fields, like we are seeing in some congressional districts, RCV prevents someone from securing their party’s nomination with only a plurality of votes. 
+
+RCV elections require the winner to have support from a majority of voters - determines which candidate has the broadest appeal, which sets up a strong nominee for the general election.
+
+RCV disincentivizes negative campaigning, so nominees are not “battle-worn” entering the general election.
+IMPLEMENTATION: 
+
+This bill, like all RCV bills this session, seeks to address the implementation considerations laid out by ELECT in their report released last November. We recognize that multi-jurisdictional RCV is more logistically challenging than what we currently allow by law, but these are changes that can be made over time. 
+The bill contains language that gives ELECT the authority to confirm 90 days before an election whether the relevant localities are capable of running a ranked choice voting election.
+
+This bill accommodates discrepancies in maximum allowed rankings between different voting systems - it seeks to sets a minimum of 5 but requires the commonwealth to use the lowest available number. Currently, that number is 3 rankings.
+
+The bill sets out guidance for election night reporting in accordance with national best practices. (May differ from language in other RCV bills but could easily be standardized in conference.)
+The bill lays out what information is required to be made public by ELECT
+BIPARTISAN SUPPORT:
+
+Ranked Choice Voting gets painted nationally as a liberal issue. But here in VA, both parties have shown a willingness to try it out.
+
+In 2021, Virginia Republicans used ranked choice voting to nominate their three statewide candidates, all of whom won in the general election. Gov. Youngkin, Lt. Gov. Sears, and Att. Gen. Miyares were all nominated using Ranked Choice Voting. They have since used RCV to nominate four congressional candidates and a House of Delegates candidate (Baxter Ennis, HD89). 
+In 2020, the Democratic-led General Assembly overwhelmingly passed HB1103, which gives localities the option to use RCV for certain local governing bodies. In 2023, the Arlington County Board of Supervisors voted to permanently adopt ranked choice voting for its primary elections after successfully using RCV in its June 2023 election.
+
+This issue is truly bipartisan, because it doesn’t benefit one party over another. It benefits voters.
+
 == Opening Statement ==
 
 === House Subcommittee Statement ===
