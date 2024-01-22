@@ -77,8 +77,6 @@ The language of the [https://docs.google.com/document/d/1nPOtTYpUgbTgsmSBwE3Aj5w
 
 == Talking Points ==
 
-TALKING POINTS FOR HB658 SUBSTITUTE:
-New language
 This bill would allow a political party to use Ranked Choice Voting in any state-run primary election for legislative, statewide, or federal office.
 
 <hr>
@@ -95,7 +93,7 @@ C. Primary elections for federal or statewide office or any office in the Genera
 
 * RCV disincentivizes negative campaigning, so nominees are not “battle-worn” entering the general election.
 
-IMPLEMENTATION: 
+==== IMPLEMENTATION ==== 
 
 This bill, like all RCV bills this session, seeks to address the implementation considerations laid out by ELECT in their report released last November. We recognize that multi-jurisdictional RCV is more logistically challenging than what we currently allow by law, but these are changes that can be made over time. 
 The bill contains language that gives ELECT the authority to confirm 90 days before an election whether the relevant localities are capable of running a ranked choice voting election.
@@ -106,7 +104,7 @@ The bill sets out guidance for election night reporting in accordance with natio
 
 The bill lays out what information is required to be made public by ELECT
 
-BIPARTISAN SUPPORT:
+==== BIPARTISAN SUPPORT ====
 
 Ranked Choice Voting gets painted nationally as a liberal issue. But here in VA, both parties have shown a willingness to try it out.
 
