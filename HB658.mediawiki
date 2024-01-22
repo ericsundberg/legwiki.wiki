@@ -73,48 +73,7 @@ This bill has no [https://lis.virginia.gov/cgi-bin/legp604.exe?241+oth+HB658F122
 
 The language of [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB658 HB658] has been substituted.
 
-A BILL to amend and reenact § 24.2-673.1 of the Code of Virginia, relating to elections; conduct of election; ranked choice voting; primaries for federal, statewide, and General Assembly offices.
-					
-Be it enacted by the General Assembly of Virginia:
- 1. That § 24.2-673.1 of the Code of Virginia is amended and reenacted as follows:
-§ 24.2-673.1. (Expires July 1, 2031) Ranked choice voting.				
-
-
-A. For purposes of this section:					
-"Ranked choice voting" means a method of casting and tabulating votes in which (i) voters rank candidates in order of preference, (ii) tabulation proceeds in rounds such that in each of round either a candidate or candidates are elected or the last-place candidate is defeated, (iii) votes for voters' next- ranked candidates are transferred from elected or defeated candidates, and (iv) tabulation ends when the number of candidates elected equals the number of offices to be filled. "Ranked choice voting" is known as "instant runoff voting" when electing a single office and "single transferable vote" when electing multiple offices.					
-"Ranking" means the number available to be assigned by a voter to a candidate to express the voter's preference for that candidate. The number “1” is the highest ranking, followed by “2” and then “3”, and so on.	
-
-B. Elections of members of a county board of supervisors or a city council may be conducted by ranked choice voting pursuant to this section. The decision to conduct an election by ranked choice voting shall be made, in consultation with the local electoral board and general registrar, by a majority vote of the board of supervisors or city council that the office being elected serves.			
-
-C. Primary elections for federal or statewide office or any office in the General Assembly may be conducted by ranked choice voting pursuant to this section. The decision to conduct a primary by ranked choice voting shall be made by the party for which the primary is being held. The party shall indicate this decision in its notice to the State Board of the adoption of a direct primary pursuant to § 24.2-516. The notice shall specify for each federal or statewide office or any office in the General Assembly for which a direct primary has been adopted whether or not such primary shall be conducted by ranked choice voting.
-
-D. In any election using ranked choice voting, the ballot shall allow voters to rank at least five qualified candidates, including qualified write-in candidates. If the election involves fewer than five qualified candidates, the ballot shall allow voters to rank as many preferences as there are qualified candidates and write-in lines. If a locality’s voting system does not support up to five rankings, the locality shall allow voters to rank the maximum number of preferences permitted by its voting system for that election. If an election for an office is conducted using multiple voting systems that support a different number of maximum rankings, then that election shall be conducted using the maximum number of rankings permitted by the voting system with the lower maximum number of preferences permitted. In any event, the number of rankings allowed in any given election shall be uniform for all voters voting on that election within the state.
-
-E. The State Board shall promulgate regulations for the proper and efficient administration of elections determined by ranked choice voting, including (i) procedures for tabulating votes in rounds, (ii) procedures for determining winners in elections for offices to which only one candidate is being elected and to which more than one candidate is being elected, and (iii) standards for ballots pursuant to § 24.2-613, notwithstanding the provisions of subsection E of that section.
-
-F. The State Board shall promulgate rules or guidance to ensure the release of unofficial preliminary results in ranked choice voting elections after the polls close, including:
-round-by-round results which shall be:
-first released as soon as a reasonable number of precincts have reported but in no event later than 11:59PM on election night,
-periodically released at regular intervals until the counting of ballots is complete, and
-clearly labeled as preliminary and include the number of counted and uncounted ballots to date; and
-ballot-level ranking data on an election-by-election basis which shall be:
-
-released no later than the counting of ballots is complete,
-published online in a machine-readable open format that can be retrieved downloaded indexed sorted and searched by commonly used internet search applications and commonly used open format software, identifiable by precinct to the extent such identification is feasible and can be provided consistent with the need to maintain voter privacy, and clearly labeled as preliminary.
- 
-In adopting rules or guidance under this subsection the State Board official shall consult with and allow for input from county and city general registrars and other local election officials.
-
-G. In addition to any other information required by law to be reported with official final results the State Board shall make public:
-(a) the number and percentage of votes that each candidate received in each round of the official tabulation;
-
-(b) the number of ballots that became inactive in each round, reported as separate figures; and
-
-(c) ballot-level ranking data on an election-by-election basis in a machine-readable open format that can be retrieved downloaded indexed sorted and searched by commonly used internet search applications and commonly used open format software and in a manner identifiable by precinct to the extent such identification is feasible and can be provided consistent with the need to maintain voter privacy.
-
-(d) Final precinct-level final-round results need not be reported unless practicable.
-
-H. The State Board may administer or prescribe standards for a voter outreach and public information program for use by any locality conducting ranked choice voting pursuant to this section.
-
+The language of the [https://docs.google.com/document/d/1VXKKBhKd3abfH_2GNzAetVGn1xHFUjqcVnoV29Xpmxo/edit substitute].
 
 == Opening Statement ==
 
