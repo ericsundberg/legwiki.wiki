@@ -133,7 +133,26 @@ institution of higher education beginning with the 2024–2025 academic year.<br
 == Opening Statement ==
 
 === House Subcommittee Statement ===
-n/a
+Thank you Madam Chair,
+
+HB163, aims to enhance the safety and mental health support for college students in Virginia. The proposal requires Virginia universities and colleges to print, on any physical student identification cards, the URL of a university-maintained webpage with contact information for local emergency services. This webpage must include campus police, sexual assault crisis centers, student health departments, and other essential resources. The bill also advises institutions to print a QR code linking students to the webpage as well.
+
+The bill also looks ahead; taking into account our quickly digitizing world, the bill sets standards and requires for maintaining the emergency services webpage if the institution issues digital student identification cards. These digital cards, a form of digital wallet, lack the physical printing surface, so ensuring the intent of the bill carries on beyond physical IDs was critical, hence its inclusion in our substitute.
+
+The substitute does not change the core objective of our initial legislation. There is still a crisis amongst our students. According to a TimelyMD survey in 2023, 50 percent of college students identified mental health struggles as their top stressor, with 71 percent indicating they grapple with issues like stress, anxiety, and depression. These statistics highlight the urgent need for proactive support and resources for students.
+
+We cannot look at these figures and handwave. It is imperative that we take proactive measures to provide essential resources and services to students. HB163 represents a small, but necessary step, in the right direction towards addressing these challenges.
+
+We have worked closely with stakeholders throughout the development of this bill; we have high hopes this substitute will be a win-win-win for all parties.
+
+Those key changes include:
+
+* Reducing need for reprints
+* Clarifying a starting date for the legislation to take affect
+* Taking into account digital technologies and digital IDs
+* Clearing up any ambiguities from the original language
+
+I believe this legislation represents a crucial initiative to support the mental health and safety of college students in Virginia. I hope that it is the will of this subcommittee to pass this bill onto the full committee for further consideration.
 
 === House Committee Statement ===
 n/a
