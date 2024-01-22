@@ -100,10 +100,12 @@ IMPLEMENTATION:
 This bill, like all RCV bills this session, seeks to address the implementation considerations laid out by ELECT in their report released last November. We recognize that multi-jurisdictional RCV is more logistically challenging than what we currently allow by law, but these are changes that can be made over time. 
 The bill contains language that gives ELECT the authority to confirm 90 days before an election whether the relevant localities are capable of running a ranked choice voting election.
 
-**This bill accommodates discrepancies in maximum allowed rankings between different voting systems - it seeks to sets a minimum of 5 but requires the commonwealth to use the lowest available number. Currently, that number is 3 rankings.**
+'''This bill accommodates discrepancies in maximum allowed rankings between different voting systems - it seeks to sets a minimum of 5 but requires the commonwealth to use the lowest available number. Currently, that number is 3 rankings.'''
 
 The bill sets out guidance for election night reporting in accordance with national best practices. (May differ from language in other RCV bills but could easily be standardized in conference.)
+
 The bill lays out what information is required to be made public by ELECT
+
 BIPARTISAN SUPPORT:
 
 Ranked Choice Voting gets painted nationally as a liberal issue. But here in VA, both parties have shown a willingness to try it out.
