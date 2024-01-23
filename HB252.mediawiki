@@ -69,7 +69,9 @@ Sickle cell disease; statewide registry; collection of sickle cell disease case 
 
 == Impact Statement ==
 
-No fiscal impact statement is currently available.
+This bill has a [https://lis.virginia.gov/cgi-bin/legp604.exe?241+oth+HB252F122+PDF fiscal impact statement].
+
+'''This bill does have a submitted [https://budget.lis.virginia.gov/amendment/2024/1/HB30/Introduced/MR/283/8h/ budget amendment], HB30 Item 283 #8h.'''
 
 == Language ==
 
