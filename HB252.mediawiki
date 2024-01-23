@@ -78,7 +78,73 @@ The language of [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB252 HB25
 == Opening Statement ==
 
 === House Subcommittee Statement ===
-n/a
+Thank you, Mr. Chair.
+
+the legislation before you aims to create a comprehensive statewide registry for sickle cell disease, promoting research, improving patient care, and maintaining the confidentiality of patient information through data-sharing agreements.
+
+According to our own state department of health:
+  
+*  1 in 325 African Americans are living with sickle cell disease in Virginia
+
+* 1 in 12 African Americans have the sickle cell trait in Virginia
+
+* Since Virginia added Hemoglobinopathy Screening to its Newborn Testing in July of 1989, on average, 75 newborns have been identified yearly with sickle cell disease.
+<hr>
+If you’re considering why the need for a state-wide sickle cell registry, the creation of this registry would:
+
+* Improve the diagnosis and treatment of sickle cell disease patients.
+
+*  Determine the need for and means of providing better long-term and follow-up care.
+
+*  Conduct epidemiological analyses of incidence, prevalence, survival, and risk factors associated with sickle cell disease in Virginia.
+
+* Improve rehabilitative programs for sickle cell disease patients.
+
+*  Assist in the training of hospital personnel.
+
+* Determine other needs of sickle cell disease patients and health personnel.
+In essence, this bill would help those living in Virginia with sickle cell disease get access to the resources they need, and also help our department of health better assist our citizens.
+
+Here is how the bill works:
+<hr>
+Information Reporting Requirements (§ 32.1-73.21):
+
+* Hospitals, clinics, and independent pathology laboratories must provide information on patients with sickle cell disease to the Commissioner.
+
+* Physicians are required to report patient information unless it has already been reported by a hospital, clinic, or in-state pathology laboratory.
+
+* Information to be reported includes patient details such as name, address, sex, race, diagnosis, trait status, newborn screening data, and other relevant identifying information.
+
+* The Commissioner will use this information to establish and maintain a statewide sickle cell disease registry.
+<hr>
+Purpose of the Statewide Registry (§ 32.1-73.21):
+
+* Improve the diagnosis and treatment of sickle cell disease patients.
+
+* Determine the need for and means of providing better long-term, follow-up care.
+
+* Conduct epidemiological analyses of incidence, prevalence, survival, and risk factors associated with sickle cell disease in Virginia.
+
+* Improve rehabilitative programs for sickle cell disease patients.
+
+* Assist in the training of hospital personnel.
+
+* Determine other needs of sickle cell disease patients and health personnel.
+<hr>
+On-Site Data Collection (§ 32.1-73.22):
+
+* The Commissioner or designee may perform on-site data collection at consenting hospitals, clinics, independent pathology laboratories, and physician offices to ensure the completeness and accuracy of the registry.
+
+* Criteria for selecting facilities for on-site data collection include the expected annual number of sickle cell disease case reports, historical completeness and accuracy of reporting rates, and whether the facility maintains its own sickle cell disease registry.
+<hr>
+Confidentiality and Data Sharing (§ 32.1-73.23):
+
+* Information submitted is to be kept confidential by the Commissioner and recipients.
+
+* Release of information is allowed only in the form of statistical or other studies that do not identify individual cases.
+
+* The Commissioner may enter into reciprocal data-sharing agreements with other sickle cell disease registries, allowing the exchange of information while ensuring confidentiality.
+
 
 === House Committee Statement ===
 n/a
