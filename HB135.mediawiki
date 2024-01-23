@@ -3,31 +3,35 @@
 == Status ==
 {| class="wikitable" cellspacing="0" cellpadding="0" style="min-height: 20px;"
 |-
-| colspan="6" | House
-| colspan="6" | Senate
+| colspan="7" | House
+| colspan="7" | Senate
 | rowspan="3" | Conference
 | rowspan="3" | Governor
 |-
-| colspan="3" | Committee
+| colspan="4" | Committee
 | colspan="3" | Floor
-| colspan="3" | Committee
+| colspan="4" | Committee
 | colspan="3" | Floor
 |-
-| Docketed
+| Referred to Committee
+| Referred to Subcommittee
 | Subcommittee
 | Committee
 | 1st
 | 2nd
 | 3rd
-| Docketed
+| Referred to Committee
+| Referred to Subcommittee
 | Subcommittee
 | Committee
 | 1st
 | 2nd
 | 3rd
 |-
-| ✔
-| 
+| Transportation
+| Transportation and Infrastructure Funding
+| On Agenda (1/23/24)
+|
 | 
 | 
 | 
