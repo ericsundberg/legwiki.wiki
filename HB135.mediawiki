@@ -161,12 +161,28 @@ As used in this chapter, unless the context requires a different meaning:
 
 '''"Photo-enforcement system"''' means a sensor installed in conjunction with a toll collection device to detect the presence of a vehicle that automatically produces one or more photographs, one or more microphotographs, a videotape, or other recorded images of each vehicle's license plate at the time it is detected by the toll collection device.
 
-'''"Unauthorized vehicle"''' means a motor vehicle that is restricted from use of the HOT lanes pursuant to subdivision 4 a of § [[http://law.lis.virginia.gov/vacode/33.2-503|33.2-503]] or does not meet the high-occupancy requirement and indicates with its electronic toll collection device that it meets the applicable high-occupancy requirements.
+'''"Unauthorized vehicle"''' means a motor vehicle that is restricted from use of the HOT lanes under subdivision 4 a of § [[http://law.lis.virginia.gov/vacode/33.2-503|33.2-503]] or does not meet the high-occupancy requirement and indicates with its electronic toll collection device that it meets the applicable high-occupancy requirements.
 
 == Opening Statement ==
 
 === House Subcommittee Statement ===
-n/a
+Thank you Madam Chair,
+
+The bill before you is a simple bill.
+
+This bill would allow our disabled veterans to use the I95 HOT lanes free of charge.
+
+In our country and Commonwealth, we evoke and praise our veterans regularly. However, if you ask many of those who served, they feel left behind and forgotten. After the parades and the anthems, after the stump speeches and ribbon cuttings, veterans remain — and many are struggling.
+
+In our Commonwealth, many disabled Veterans suffer deeply from traffic. I have heard from many constituents about their ire and problems with I95 traffic. To quote a constituent, a friend, and a veteran, former councilman Rev. Hashmel Turner, who told me that veterans often miss appointments when traveling to DC, "it may be two months before you can get another appointment scheduled... we served our nation... [but many have] returned home seem to be treated [as expendable]."
+
+Our veterans have served this country, and we must in return serve them. Fifteen minutes less on the road may not seem like a lot, but it really can be a game-changer in mobility and freedom.
+
+We will not be able to solve all the issues this session, we never can. But, I believe this bill is a necessity: legislatively and morally. This is a small favor to pay back such a large debt.
+
+As currently written, this bill permits vehicles displaying a disabled veteran license plate, as issued under § 46.2-739, to be granted an exemption from the tolls on the I95 HOT lanes, irrespective of the number of occupants in the vehicle. 
+
+It was brought to our office's attention that restricting the bill to I95 may be "discriminatory" under the agreement between VDOT and the HOT lane operator, Transurban. I am amenable to striking language in the bill that limits this bill specifically to I95; striking that language would alleviate that immediate concern. 
 
 === House Committee Statement ===
 n/a
