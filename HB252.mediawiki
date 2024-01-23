@@ -107,7 +107,7 @@ In essence, this bill would help those living in Virginia with sickle cell disea
 <hr>
 '''Here is how the bill works:'''
 <hr>
-'''Information Reporting Requirements (§ 32.1-73.21):'''
+'''Information Reporting Requirements (§ 32.1-73.21):'''<br>
 
 * Hospitals, clinics, and independent pathology laboratories must provide information on patients with sickle cell disease to the Commissioner.
 
@@ -117,7 +117,7 @@ In essence, this bill would help those living in Virginia with sickle cell disea
 
 * The Commissioner will use this information to establish and maintain a statewide sickle cell disease registry.
 <hr>
-'''Purpose of the Statewide Registry (§ 32.1-73.21):'''
+'''Purpose of the Statewide Registry (§ 32.1-73.21):'''<br>
 
 * Improve the diagnosis and treatment of sickle cell disease patients.
 
@@ -131,13 +131,13 @@ In essence, this bill would help those living in Virginia with sickle cell disea
 
 * Determine other needs of sickle cell disease patients and health personnel.
 <hr>
-'''On-Site Data Collection (§ 32.1-73.22):'''
+'''On-Site Data Collection (§ 32.1-73.22):'''<br>
 
 * The Commissioner or designee may perform on-site data collection at consenting hospitals, clinics, independent pathology laboratories, and physician offices to ensure the completeness and accuracy of the registry.
 
 * Criteria for selecting facilities for on-site data collection include the expected annual number of sickle cell disease case reports, historical completeness and accuracy of reporting rates, and whether the facility maintains its own sickle cell disease registry.
 <hr>
-'''Confidentiality and Data Sharing (§ 32.1-73.23):'''
+'''Confidentiality and Data Sharing (§ 32.1-73.23):'''<br>
 
 * Information submitted is to be kept confidential by the Commissioner and recipients.
 
