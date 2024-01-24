@@ -104,44 +104,16 @@ B. For the purposes of §§ 22.1-277.04, 22.1-277.05, 22.1-277.2, and 22.1-277.2
 
 === House Subcommittee Statement ===
 
-House Bill 536 will enact comprehensive, enumerated, anti-bullying
-and harassment legislation in Virginia. Anti-bullying and harassment legislation that applies to
-K–12 education is designed to address the needs of students who experience victimization in
-their schools.
+House Bill 536 will enact comprehensive, enumerated, anti-bullying and harassment legislation in Virginia. Anti-bullying and harassment legislation that applies to K–12 education is designed to address the needs of students who experience victimization in their schools.
 
-The most effective policies require protections for all students and also specify, or
-enumerate, categories of students who are particularly vulnerable due to bias and who research
-shows experience the highest rates of victimization. State anti-bullying and harassment
-legislation, and local education agency policies, should specifically protect students based on
-their actual or perceived race, color, national origin, sex, disability status, sexual orientation,
-gender identity or expression, ethnicity and religion.
+The most effective policies require protections for all students and also specify, or enumerate, categories of students who are particularly vulnerable due to bias and who research shows experience the highest rates of victimization. State anti-bullying and harassment legislation, and local education agency policies, should specifically protect students based on their actual or perceived race, color, national origin, sex, disability status, sexual orientation, gender identity or expression, ethnicity and religion.
 
-GLSEN’s National School Climate Survey has consistently found that when LGBTQI+ youth
-report that their school has an anti-bullying policy that enumerates and expressly prohibits
-bullying and harassment based on sexual orientation and gender identity, they are more likely to
-report their harassment and bullying. State anti-bullying laws set a standard for local education
-agencies and schools to adopt enumerated anti-bullying policies.
+GLSEN’s National School Climate Survey has consistently found that when LGBTQI+ youth report that their school has an anti-bullying policy that enumerates and expressly prohibits bullying and harassment based on sexual orientation and gender identity, they are more likely to report their harassment and bullying. State anti-bullying laws set a standard for local education agencies and schools to adopt enumerated anti-bullying policies.
 
-* Bullying is not limited to specific schools or states but instead affects students
-across the country. While virtually all states have passed legislation to combat
-bullying, few states have taken the initiative to include protected characteristics,
-including sexual orientation and gender identity, as an enumerated group
-protected against bullying.
-* Twenty-one states and the District of Columbia have passed legislation that
-specifically prohibits bullying and harassment of students in K-12 schools based
-sexual orientation and gender identity.
-* Three states (Hawaii, Utah, West Virginia) and the territories of Puerto Rico and
-the Northern Mariana Islands have regulations that protect students from bullying
-and harassment on the basis of sexual orientation and gender identity.
-* Federally, the U.S. Department of Education (ED), has communicated that
-publicly funded schools have an obligation to prevent and effectively respond to
-anti-LGBTQI+ bullying or harassment under Title IX, which prohibits
-discrimination based on sex in federally funded educational programming and
-activities. A formal Title IX rule-making process is underway that would affirm
-nondiscrimination protections based on sexual orientation, gender identity, sex
-stereotypes, sex characteristics (including intersex traits), and pregnancy and
-related conditions. A rule is anticipated in early 2024 with an implementation date
-in fall of 2024.
+* Bullying is not limited to specific schools or states but instead affects students across the country. While virtually all states have passed legislation to combat bullying, few states have taken the initiative to include protected characteristics, including sexual orientation and gender identity, as an enumerated group protected against bullying.
+* Twenty-one states and the District of Columbia have passed legislation that specifically prohibits bullying and harassment of students in K-12 schools based sexual orientation and gender identity.
+* Three states (Hawaii, Utah, West Virginia) and the territories of Puerto Rico and the Northern Mariana Islands have regulations that protect students from bullying and harassment on the basis of sexual orientation and gender identity.
+* Federally, the U.S. Department of Education (ED), has communicated that publicly funded schools have an obligation to prevent and effectively respond to anti-LGBTQI+ bullying or harassment under Title IX, which prohibits discrimination based on sex in federally funded educational programming and activities. A formal Title IX rule-making process is underway that would affirm nondiscrimination protections based on sexual orientation, gender identity, sex stereotypes, sex characteristics (including intersex traits), and pregnancy and related conditions. A rule is anticipated in early 2024 with an implementation date in fall of 2024.
 
 We are addressing a real problem in Virginia:
 
@@ -175,59 +147,23 @@ Studies have shown that enumerating sexual orientation and gender identity in
 anti-bullying laws can effectively lessen the harassment that students face.
 Specifically:
 
-* The vast majority of LGBTQ+ students in Virginia regularly (sometimes,
-often, or frequently) heard anti-LGBTQ+ remarks. Many also regularly
-heard school staff make homophobic remarks (55%) and negative
-remarks about someone’s gender expression (70%). Additionally, most
-LGBTQ+ students in Virginia experienced anti-LGBTQ+ victimization at
-school. They also experienced victimization at school based on religion
-(21%), disability (37%), and race/ethnicity (21%). Most never reported the
-incident to school staff (68%), and of those who had, only 27% of
-LGBTQ+ students said that it resulted in effective staff intervention.
-* GLSEN Research has found that students who attended schools with an
-enumerated policy heard fewer homophobic and racist remarks compared
-to students with no anti-bullying policy. Students were more likely to feel
-unsafe in schools with generic policies or no policies. These students
-were also less likely to perceive bullying, name-calling, or harassment as
-a problem at their school compared to students in schools with a generic
-policy or with no policy.
-* Students from schools with an enumerated policy hear less often
-the expressions “that’s so gay” or “you’re so gay” (47.2% vs.
-63.3%), and sexist remarks (49.4% v. 64.9%) than students
-attending schools with a generic policy, and hear less often racist
-remarks (33.7% v. 44.1%) than students attending schools without
-any policy.
-* LGBTQ+ students who attend schools with an enumerated policy
-experience less victimization in school based on their sexual
-orientation (17.5% v. 30.8%) or gender expression (22.6% v.
-31.6%) than students who attend a school with a generic policy.
+* The vast majority of LGBTQ+ students in Virginia regularly (sometimes, often, or frequently) heard anti-LGBTQ+ remarks. Many also regularly heard school staff make homophobic remarks (55%) and negative
+remarks about someone’s gender expression (70%). Additionally, most LGBTQ+ students in Virginia experienced anti-LGBTQ+ victimization at school. They also experienced victimization at school based on religion (21%), disability (37%), and race/ethnicity (21%). Most never reported the incident to school staff (68%), and of those who had, only 27% of LGBTQ+ students said that it resulted in effective staff intervention.
+* GLSEN Research has found that students who attended schools with an enumerated policy heard fewer homophobic and racist remarks compared to students with no anti-bullying policy. Students were more likely to feel
+unsafe in schools with generic policies or no policies. These students were also less likely to perceive bullying, name-calling, or harassment as a problem at their school compared to students in schools with a generic policy or with no policy.
+* Students from schools with an enumerated policy hear less often the expressions “that’s so gay” or “you’re so gay” (47.2% vs. 63.3%), and sexist remarks (49.4% v. 64.9%) than students attending schools with a generic policy, and hear less often racist remarks (33.7% v. 44.1%) than students attending schools without any policy.
+* LGBTQ+ students who attend schools with an enumerated policy experience less victimization in school based on their sexual orientation (17.5% v. 30.8%) or gender expression (22.6% v. 31.6%) than students who attend a school with a generic policy.
 * Educators in schools with enumerated anti-bullying policies
 reported higher levels of comfort addressing bullying based on
 sexual orientation (77.7% v. 53.9%) and gender expression
 (72.3% v. 52.2%) than educators in schools with no anti-bullying
 policy.
 * Educators report feeling “somewhat” or “very comfortable” intervening in bias-based bullying behavior based on sexual orientation (77.7%), gender expression (72.3%), and race (80.5%) in schools with an enumerated anti-bullying policy.
-* Only 13% of LGBTQ+ students in Virginia attended a school with a
-comprehensive anti-bullying/harassment policy that included specific
-protections based on sexual orientation and gender identity/expression.
-Only 11% had a policy or official guidelines to support transgender and
-non-binary students.
-* In the Commonwealth of Virginia, the General Assembly passed generic
-legislation to help the approximately 50% of students that reported being bullied
-in Virginia schools. Individual school districts are also required to enact their own
-policies to prevent bullying. (§ 22.1-276.01)
-* However, the Virginia anti-bullying law does not enumerate any specific groups of
-students who must be protected but protects students generally. Virginia school
-district policies including specific LGBTQ+ protections are few and far between.
-In order to successfully combat racialized and anti-LGBTQ+ bullying, Virginia
-needs to amend its anti-bullying law and implement a statewide policy that
-includes enumerated protection against bullying for LGBTQ+ students.
-* Given the attitudes and current climate from the VDOE towards LGBTQ+
-students, and that the AG will likely litigate/not implement the Title IX regulations
-once they are released (See: AG Miyares joins 20 state AGs in suing to block
-USDA from implementing non-discrimination rules against LGBTQ+ students),
-enumeration would provide critical protections for all students, including LGBTQ+
-students, in Virginia’s schools without fear of political gamesmanship.
+* Only 13% of LGBTQ+ students in Virginia attended a school with a comprehensive anti-bullying/harassment policy that included specific protections based on sexual orientation and gender identity/expression. Only 11% had a policy or official guidelines to support transgender and non-binary students.
+* In the Commonwealth of Virginia, the General Assembly passed generic legislation to help the approximately 50% of students that reported being bullied in Virginia schools. Individual school districts are also required to enact their own policies to prevent bullying. (§ 22.1-276.01)
+* However, the Virginia anti-bullying law does not enumerate any specific groups of students who must be protected but protects students generally. Virginia school district policies including specific LGBTQ+ protections are few and far between.
+* In order to successfully combat racialized and anti-LGBTQ+ bullying, Virginia needs to amend its anti-bullying law and implement a statewide policy that includes enumerated protection against bullying for LGBTQ+ students.
+* Given the attitudes and current climate from the VDOE towards LGBTQ+ students, and that the AG will likely litigate/not implement the Title IX regulations once they are released (See: AG Miyares joins 20 state AGs in suing to block USDA from implementing non-discrimination rules against LGBTQ+ students), enumeration would provide critical protections for all students, including LGBTQ+ students, in Virginia’s schools without fear of political gamesmanship.
 
 == Support and Opposition ==
 
