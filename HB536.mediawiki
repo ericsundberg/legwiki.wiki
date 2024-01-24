@@ -1,0 +1,143 @@
+= HB 536 Student bullying; adjusts definition, characteristics of victim. =
+
+== Status ==
+
+{| class="wikitable" cellspacing="0" cellpadding="0" style="min-height: 20px;"
+|-
+| colspan="7" | House
+| colspan="7" | Senate
+| rowspan="3" | Conference
+| rowspan="3" | Governor
+|-
+| colspan="4" | Committee
+| colspan="3" | Floor
+| colspan="4" | Committee
+| colspan="3" | Floor
+|-
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+|-
+| Education
+| Early Childhood
+| On agenda 1/24
+|
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|}
+
+== Overview ==
+
+=== Summary as Introduced ===
+Employment verification of school employees.
+
+=== Patrons ===
+
+==== House Patrons ====
+*Joshua G. Cole (chief patron)
+
+==== Senate Patrons ====
+*None
+
+=== Full Text ===
+'''01/05/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB355 Prefiled and ordered printed; offered 01/10/24 24104888D] [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB355+pdf PDF]
+
+=== History ===
+* '''01/05/24  House:''' Prefiled and ordered printed; offered 01/10/24 24104888D
+* '''01/05/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+com+H09 Referred to Committee on Education]
+* '''01/19/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+sub+H09001 Assigned Education sub: K-12 Subcommittee]
+
+== Impact Statement ==
+
+A [https://lis.virginia.gov/cgi-bin/legp604.exe?241+oth+HB355F122+PDF fiscal impact statement] is available for this bill.
+
+== Language ==
+
+The language of [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB355 HB355] can be viewed here.
+
+HOUSE BILL NO. 355<br>
+Offered January 10, 2024<br>
+Prefiled January 5, 2024<br>
+A BILL to amend the Code of Virginia by adding a section numbered 22.1-296.5, relating to employment verification of school employees.<br>
+----------<br>
+Patron-- Cole<br>
+----------<br>
+Referred to Committee on Education<br>
+----------<br>
+Be it enacted by the General Assembly of Virginia:
+
+1. That the Code of Virginia is amended by adding a section numbered 22.1-296.5 as follows:
+
+''§ 22.1-296.5. Employment verification of school employees.''
+
+''A school board shall provide a written verification of employment within 10 days of receipt of the request from a former employee.''
+
+== Opening Statement ==
+
+=== House Subcommittee Statement ===
+Thank you Madam Chair,
+
+This bill comes as a request from one of my localities, Stafford County.
+
+HB355 would require a school board to provide a written verification of employment within 10 days of receipt of the request from a former employee.
+
+The intent of this change is largely clerical. 
+
+The county wants to ensure the best educators are being hired — that goal can be slowed if necessary employment history is not transferred in a timely-fashion. 
+
+The hiring process requires thorough background checks, which includes verification of prior employment, to determine suitability for employment. 
+
+Currently, the Code does not define a required time period in which verification must be provided. This bill sets that time period to 10 days.
+
+This change intends to reduce hiring delays of job candidates.
+
+As many of you are well aware, Stafford county, and many other localities are currently experiencing a teacher shortage. This alleviates on protentional stalling point in the process. 
+
+Enacting this 10 day verification process will:
+
+1. Ensure the quality staff for our school systems
+
+2. Streamline the process of onboarding the candidates
+
+3. Set an expectation to receive verified records in a timely manner
+
+I hope it is the will of the subcommittee to report the bill to full committee.
+
+Thank you.
+
+=== House Committee Statement ===
+n/a
+
+=== Floor Statement ===
+n/a
+
+=== Senate Subcommittee Statement ===
+n/a
+
+=== Senate Committee Statement ===
+n/a
+
+== Support and Opposition ==
+
+No support or opposition is currently noted.
