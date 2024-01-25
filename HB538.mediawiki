@@ -1,0 +1,103 @@
+= HB 538 Virginia Student Environmental Literacy Plan Grant Fund and Program; established. =
+
+== Status ==
+
+{| class="wikitable" cellspacing="0" cellpadding="0" style="min-height: 20px;"
+|-
+| colspan="7" | House
+| colspan="7" | Senate
+| rowspan="3" | Conference
+| rowspan="3" | Governor
+|-
+| colspan="4" | Committee
+| colspan="3" | Floor
+| colspan="4" | Committee
+| colspan="3" | Floor
+|-
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+|-
+| Education
+| K-12
+| 
+|
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|}
+
+== Overview ==
+
+=== Summary as Introduced ===
+Virginia Student Environmental Literacy Plan Grant Fund and Program established. Requires the Office of Environmental Education within the Department of Conservation and Recreation (the Department), in conjunction with the Department of Education and any other stakeholder that it deems appropriate, to implement the Virginia Student Environmental Literacy Plan Grant Program and Fund for school districts to develop local student environmental literacy plans and, with consultation from the Department of Education, to maintain a state environmental literacy plan. The bill establishes the Program and Fund, to be administered by the Office, for the purpose of awarding grants on a competitive basis to any local school board that seeks assistance to initiate, expand, or improve teacher professional development opportunities or student environmental education programs that align with the content and objectives of the bill.
+
+=== Patrons ===
+
+==== House Patrons ====
+*Joshua G. Cole (chief patron)
+
+==== Senate Patrons ====
+*None
+
+=== Full Text ===
+'''01/09/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB538 Prefiled and ordered printed; offered 01/10/24 24104804D] [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB538+pdf PDF]
+
+=== History ===
+* '''01/09/24  House:''' Prefiled and ordered printed; offered 01/10/24 24104804D
+* '''01/09/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+com+H09 Referred to Committee on Education]
+* '''01/19/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+sub+H09001 01/16/24 Assigned Education sub: K-12 Subcommittee]
+
+== Impact Statement ==
+
+This bill has a [https://lis.virginia.gov/cgi-bin/legp604.exe?241+oth+HB538F122+PDF fiscal impact statement] available.
+
+== Language ==
+
+The language of [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB538 HB538] can be viewed here.
+
+== Opening Statement ==
+
+=== House Subcommittee Statement ===
+
+n/a
+
+=== House Committee Statement ===
+n/a
+
+=== Floor Statement ===
+n/a
+
+=== Senate Subcommittee Statement ===
+n/a
+
+=== Senate Committee Statement ===
+n/a
+
+== Support and Opposition ==
+
+No support or opposition is currently noted.
+
+== Notes ==
+
+n/a
