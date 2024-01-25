@@ -56,6 +56,7 @@ Virginia Consumer Protection Act; recycling information on products. Prohibits t
 
 ==== House Patrons ====
 *Joshua G. Cole (chief patron)
+* Alfonso Lopez (chief-co patron)
 
 ==== Senate Patrons ====
 *None
@@ -100,6 +101,8 @@ This is intended to protect consumers from inaccurate labeling and protect to th
 
 Mr. Chair, I have been working diligently with multiple stakeholders to reach common ground on this bill. I know there are still concerns with the language, however, I believe the best step is to continue forward to full committee to keep the bill alive and have any further discussions with stakeholders to address concerns as needed.
 
+This bill is supported by the Virginia Youth Climate Committee and the Sierra Club.
+
 I hope be will of the subcommittee to report this legislation to full committee. 
 
 === House Committee Statement ===
@@ -117,3 +120,25 @@ n/a
 == Support and Opposition ==
 
 No support or opposition is currently noted.
+
+== Notes ==
+
+An Act to Enforce Recycling Claims
+
+Be it hereby enacted by the congress of Virginia assembled;
+
+Whereas agencies in Virginia are held to standards of honesty and transparency, deception of consumers
+involving recycling practices is unethical and exploitative;
+
+Section I:
+For the purpose of this bill, recycling claims are defined as labeling containers as if they will be recycled
+when that is untrue, e.g. when all waste goes to the same place instead of being separated causing the
+public to be misled; Agencies are defined as any corporation or government owned facility subject to
+Virginia jurisdiction;
+
+Section II:
+Any agency found to be misleading employees and consumers about recycling practices will be subject
+to state penalties resulting in the loss of health certification;
+
+Section III:
+This bill shall take effect ninety-one days after passage.
