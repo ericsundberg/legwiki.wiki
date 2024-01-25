@@ -74,7 +74,24 @@ The language of [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB228 HB22
 == Opening Statement ==
 
 === House Subcommittee Statement ===
-n/a
+
+Thank you Mr. Chair,
+
+Before you is HB228 — which I affectionately call the greenwashing act.
+
+This bill aims to hold companies accountable who claim their products are recyclable when they’re not.
+
+Any agency found to be misleading employees and consumers about recycling practices, i.e. specifically labeling products are recyclable when not, will be subject to state penalties as defined in the VA consumer protection act.
+
+Imagine a company that produces water bottles. 
+
+They print on their bottle labels that the bottles are recyclable, meaning they can be put in recycling bins and turned into new products after use.
+
+Now, according to this newly prohibited practice, if that company's water bottles are not made of materials that can actually be recycled according to the recycling plans set by the local authorities in Virginia (where the Commonwealth of Virginia has its waste management rules, like § 10.1-1411), then this would prohibit them to claim that the bottles are recyclable on their labels.
+
+So, if the bottles are made of a material that cannot be effectively recycled in the local recycling facilities, the company cannot say they are recyclable on the labels because that would be misleading customers.
+
+This law ensures that when products claim to be recyclable, they must actually be recyclable based on the local waste management plans.
 
 === House Committee Statement ===
 n/a
