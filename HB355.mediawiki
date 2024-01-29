@@ -32,7 +32,7 @@
 | Education
 | K-12
 | Reported to full (Y-9, N-1)
-|
+| Reported to floor (Y-18, N-0)
 | 
 | 
 | 
@@ -130,7 +130,12 @@ Thank you.
 n/a
 
 === Floor Statement ===
-n/a
+
+House Bill 355 would require a school board to provide a written verification of employment within '''10 working days''' of receipt of the request from a former employee. 
+
+This simple clerical fix would ensure school divisions across the commonwealth are able to hire and onboard well qualified and able educators in a quicker manner.
+
+I hope it would be the pleasure of the body to engross and pass the bill on to it’s third reading.
 
 === Senate Subcommittee Statement ===
 n/a
