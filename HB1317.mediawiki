@@ -1,32 +1,37 @@
 = HB 1317 Public schools; transfer and management of scholastic records, disclosure of information in court. =
 == Status ==
+
 {| class="wikitable" cellspacing="0" cellpadding="0" style="min-height: 20px;"
 |-
-| colspan="6" | House
-| colspan="6" | Senate
+| colspan="7" | House
+| colspan="7" | Senate
 | rowspan="3" | Conference
 | rowspan="3" | Governor
 |-
-| colspan="3" | Committee
+| colspan="4" | Committee
 | colspan="3" | Floor
-| colspan="3" | Committee
+| colspan="4" | Committee
 | colspan="3" | Floor
 |-
-| Docketed
+| Referred to Committee
+| Referred to Subcommittee
 | Subcommittee
 | Committee
 | 1st
 | 2nd
 | 3rd
-| Docketed
+| Referred to Committee
+| Referred to Subcommittee
 | Subcommittee
 | Committee
 | 1st
 | 2nd
 | 3rd
 |-
-| 
-| 
+| Education
+| K-12
+| On agenda (1/30)
+|
 | 
 | 
 | 
@@ -49,9 +54,11 @@ Public schools; transfer and management of scholastic records; disclosure of inf
 === Patrons ===
 
 ==== House Patrons ====
-*Joshua G. Cole (chief patron)
+* Joshua G. Cole (chief patron)
+* Paul V. Milde (chief co-patron)
 
 ==== Senate Patrons ====
+
 *None
 
 === Full Text ===
@@ -60,6 +67,7 @@ Public schools; transfer and management of scholastic records; disclosure of inf
 === History ===
 * '''01/10/24  House:''' Presented and ordered printed 24104683D
 * '''01/10/24  House:''' Committee Referral Pending
+* '''01/29/24  House:''' Assigned Education sub: K-12 Subcommittee
 
 == Impact Statement ==
 
@@ -72,7 +80,28 @@ The language of [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB1317 HB1
 == Opening Statement ==
 
 === House Subcommittee Statement ===
-n/a
+
+Thank you Madam Chair,
+
+HB1317 requires the superintendent of any school division to forward notifications of legal case outcomes for students not enrolled in their division to the superintendent of the school division where the student is enrolled or intends to enroll. This action is taken when the other school division requests the student's scholastic records.
+
+This bill:
+
+* Addresses transfer and management of scholastic records and disclosure of information in court notices.
+
+* Enhances transparency and efficiency in handling scholastic records by requiring superintendents to forward notifications in delinquency cases to the school division where the student intends to enroll.
+
+* Ensures complete student disciplinary records are transferred to the receiving school division upon request, supporting informed decision-making.
+
+* Promotes a safer and more collaborative educational environment.
+
+HB1317 is a bipartisan bill requested by Stafford County and chief-co-patroned by Delegate Milde.
+
+This bill is identical to SB443, carried by Senator Durant.
+
+The bill has no fiscal impact according to the Department of Planning and Budget.
+
+I hope that it be the will of this subcommittee to report the bill to full committee.
 
 === House Committee Statement ===
 n/a
@@ -86,4 +115,10 @@ n/a
 === Senate Committee Statement ===
 n/a
 
+== Potential Questions ==
+
+Q: 
+
 == Support and Opposition ==
+
+=== Support ===
