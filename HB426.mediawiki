@@ -1,32 +1,37 @@
 = HB 426 Counseling, Board of; licensure of professional counselors without examination. =
 == Status ==
+
 {| class="wikitable" cellspacing="0" cellpadding="0" style="min-height: 20px;"
 |-
-| colspan="6" | House
-| colspan="6" | Senate
+| colspan="7" | House
+| colspan="7" | Senate
 | rowspan="3" | Conference
 | rowspan="3" | Governor
 |-
-| colspan="3" | Committee
+| colspan="4" | Committee
 | colspan="3" | Floor
-| colspan="3" | Committee
+| colspan="4" | Committee
 | colspan="3" | Floor
 |-
-| Docketed
+| Referred to Committee
+| Referred to Subcommittee
 | Subcommittee
 | Committee
 | 1st
 | 2nd
 | 3rd
-| Docketed
+| Referred to Committee
+| Referred to Subcommittee
 | Subcommittee
 | Committee
 | 1st
 | 2nd
 | 3rd
 |-
-| ✔
-| 
+| Health and Human Services
+| Health Professions
+| On agenda 2/1
+|
 | 
 | 
 | 
@@ -113,7 +118,11 @@ This bill has a [https://lis.virginia.gov/cgi-bin/legp604.exe?241+oth+HB426F122+
 
 == Language ==
 
-The language of [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB426 HB426] can be viewed here.
+There is substitute language for this bill:
+
+1. § 1. That the Board of Counseling (the Board) shall review the regulations for the licensure of professional counselors and develop an examination alternative to licensure that does not conflict with the requirements set forth in the Counseling Compact entered into under § 54.1-3500.1 of the Code of Virginia. Under this alternative pathway, the Board may issue a license to practice as a professional counselor without examination to an individual who has applied for such license and who satisfies all other education, experience, and fitness to practice requirements.
+
+The original language of [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB426 HB426] can be viewed here.
 
 == Opening Statement ==
 
