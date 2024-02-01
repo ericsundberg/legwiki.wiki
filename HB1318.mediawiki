@@ -1,0 +1,126 @@
+= HB 1318 1915(c) Home and Community-Based Services Medicaid Waivers; state plan amendments, program rule. =
+
+== Status ==
+
+{| class="wikitable" cellspacing="0" cellpadding="0" style="min-height: 20px;"
+|-
+| colspan="7" | House
+| colspan="7" | Senate
+| rowspan="3" | Conference
+| rowspan="3" | Governor
+|-
+| colspan="4" | Committee
+| colspan="3" | Floor
+| colspan="4" | Committee
+| colspan="3" | Floor
+|-
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+|-
+| Public Safety
+| Public Safety
+| On agenda 2/1
+|
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|}
+
+== Overview ==
+
+=== Summary as Introduced ===
+Department of Medical Assistance Services; Department of Behavioral Health and Developmental Services; 1915(c) Home and Community-Based Services Medicaid Waivers; state plan amendments; program rule modifications. Directs the Department of Medical Assistance Services and the Department of Behavioral Health and Developmental Services to seek to modify the program rules for certain 1915(c) Home and Community-Based Services Medicaid Waivers to eliminate the requirement that in order for a legally responsible individual to receive reimbursement for personal care services, no one else be available to provide such services to the Medicaid member.
+
+=== Patrons ===
+
+==== House Patrons ====
+* Joshua G. Cole (chief patron)
+
+==== Senate Patrons ====
+*None
+
+=== Full Text ===
+'''01/05/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB355 Prefiled and ordered printed; offered 01/10/24 24104888D] [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB355+pdf PDF]
+
+=== History ===
+* '''01/05/24  House:''' Prefiled and ordered printed; offered 01/10/24 24104888D
+* '''01/05/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+com+H09 Referred to Committee on Education]
+* '''01/19/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+sub+H09001 Assigned Education sub: K-12 Subcommittee]
+
+== Impact Statement ==
+
+This bill has fiscal impact statement available. No increase is expected.
+
+== Language ==
+
+The language of [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB1318 HB1318] can be viewed here.
+
+== Opening Statement ==
+
+=== House Subcommittee Statement ===
+
+Thank you, Chair,
+
+HB1423 is aimed at improving our state's Medicaid waiver programs, specifically the 1915(c) Home and Community-Based Services Medicaid Waivers. The proposed amendments seek to address several crucial issues within these programs, and I would like to highlight key points for your consideration:
+
+* The current system impacts in-home health care workers and family members who receive compensation for their services. We aim to make the process more accessible and efficient for them.
+
+* Eligibility criteria for these programs are often perceived as unfair, and we believe that changes are needed to create a more equitable system.
+
+* The reimbursement rate for in-home health care currently stands at $16.30 per hour, which may not adequately reflect the demands of the job.
+
+* Concerns about the susceptibility of individuals to sexual assault in certain facilities underscore the urgency of these amendments.
+
+* The estimated costs of these programs are substantial, with a potential tenfold increase in expenses for children with special needs.
+
+* We need to address the "use or lose" funds issue to ensure efficient utilization of resources.
+
+* These changes will affect programs such as CCC+ (Commonwealth Coordinated Care Plus), the Community Living waiver, and FIS (Family and Individual Supports).
+
+* Lastly, we should consider the implications for Employer of Registry (EOR) concerns in the context of these amendments.
+
+I hope that you find these points compelling and that it will be the will of the body to report the bill to the full committee. These amendments aim to make our Medicaid waiver programs more effective and equitable for those who rely on them. Thank you for your consideration.
+
+
+=== House Committee Statement ===
+n/a
+
+=== Floor Statement ===
+n/a
+
+=== Senate Subcommittee Statement ===
+n/a
+
+=== Senate Committee Statement ===
+n/a
+
+== Talking Points ==
+
+
+== Support and Opposition ==
+
+=== Supporting ===
+
+=== Opposed ===
+
