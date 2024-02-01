@@ -1,0 +1,175 @@
+= HB 1423 Restorative housing and isolated confinement; restrictions on use. =
+
+== Status ==
+
+{| class="wikitable" cellspacing="0" cellpadding="0" style="min-height: 20px;"
+|-
+| colspan="7" | House
+| colspan="7" | Senate
+| rowspan="3" | Conference
+| rowspan="3" | Governor
+|-
+| colspan="4" | Committee
+| colspan="3" | Floor
+| colspan="4" | Committee
+| colspan="3" | Floor
+|-
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+|-
+| Health and Human Services
+| Social Services
+| On agenda 2/1
+|
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|}
+
+== Overview ==
+
+=== Summary as Introduced ===
+Restorative housing and isolated confinement; restrictions on use. Prohibits the use of isolated confinement, defined in the bill, in state correctional facilities, subject to certain exceptions. The bill requires that before placing an incarcerated person in restorative housing or isolated confinement for his own protection, the facility administrator shall place an incarcerated person in a less restrictive setting, including by transferring such person to another institution or to a special-purpose housing unit for incarcerated persons who face similar threats. The bill requires that if an incarcerated person is placed in restorative housing or isolated confinement, such placement shall be reviewed every 48 hours and the facility administrator shall ensure that the incarcerated person receives a medical and mental health evaluation from certified medical and mental health professionals within one working day of placement in restorative housing or any form of isolated confinement. The bill also requires the facility administrator to notify the regional administrator in writing that an incarcerated person was placed in restorative housing or isolated confinement within 24 hours of such placement. The bill also requires that formal reviews of an incarcerated person's placement in any form of isolated confinement shall be held in such person's presence, inform him of any reason or reasons administrative officials believe isolated confinement remains necessary, and give the incarcerated person an opportunity to respond to those reasons, and a formal ruling shall be provided to the incarcerated individual within 24 hours.
+
+=== Patrons ===
+
+==== House Patrons ====
+* Joshua G. Cole (chief patron)
+* Candi Mundon King (chief co-patron)
+* Patrick A. Hope (chief co-patron)
+* Sam Rasoul (chief co-patron)
+
+==== Senate Patrons ====
+*None
+
+=== Full Text ===
+'''01/05/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB355 Prefiled and ordered printed; offered 01/10/24 24104888D] [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB355+pdf PDF]
+
+=== History ===
+* '''01/05/24  House:''' Prefiled and ordered printed; offered 01/10/24 24104888D
+* '''01/05/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+com+H09 Referred to Committee on Education]
+* '''01/19/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+sub+H09001 Assigned Education sub: K-12 Subcommittee]
+
+== Impact Statement ==
+
+This bill has fiscal impact statement available.
+
+The DOC will likely attempt to send a large fiscal impact statement to appropriations, however, as this is already there policy, there should be no fiscal impact.
+
+== Language ==
+
+The language of [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB1244 HB1244] can be viewed here.
+
+== Opening Statement ==
+
+=== House Subcommittee Statement ===
+
+Thank you, Mr. Chair,
+
+HB1423 directs the Department of Medical Assistance Services to annually publish on its website the average hourly payment rates for home care services for each type of service provided. The bill also requires the Department to publish the total number of Medicaid-paid home care claims and the number of Medicaid enrollees who received home care services in the prior year.
+
+Here are the facts:
+
+* Virginia families are facing an immediate Care Crisis. Low wages and lack of benefits for home care workers is making it difficult for older adults, people with disabilities, and families to recruit and retain the care workers they need.
+
+* In most of Virginia, consumer-directed Home Care workers make only $13.34 per hour. That means that a home care worker who works 40 hours per week lifting, washing, cleaning and caring earns only $27,747 per year. That is not enough to live off of or to raise a family on. 
+
+* This is not only an economic justice issue, it’s also a racial justice and gender justice issue. Minimum wage workers are disproportionately Black, Brown, and API women. In fact, 90% of Home Care workers are women, 65% of Home Care workers are Black, Brown or API, and over 20% are immigrants.
+
+* Data and tracking spending has been notoriously poor in HCBS, while there’s a ton of reporting for other settings like hospitals and even nursing homes 
+
+* The intent of this legislation is to fix that and ensure that public funding (Medicaid $) is going to care and not profits.
+
+I have heard from the Department of Medical Assistance Services (DMAS) who informed my staff that they are working on providing a new dashboard to share data that is covered in this bill. This will be launched at some point in the future.
+
+However, we also heard from DMAS that this bill will not limit or derail the implementation of this dashboard.
+
+I believe we should codify this into law, to make this requirement clear, consistent, and continued.
+
+This is good for workers, this is good for transparency, this is good for setting a precedent of a government that is accessible to the people.
+
+I hope it will be the will of this committee to report the bill to full committee.
+
+=== House Committee Statement ===
+n/a
+
+=== Floor Statement ===
+n/a
+
+=== Senate Subcommittee Statement ===
+n/a
+
+=== Senate Committee Statement ===
+n/a
+
+== Talking Points ==
+
+
+== Support and Opposition ==
+
+=== Supporting ===
+
+* ACLU People Power Fairfax
+* Bridging The Gap In Virginia
+* Charlottesville Chapter National Organization for Women
+* Coalition for Justice
+* EJUSA Evangelical Network
+* Fighting 4 Freedom
+* Greater Washington (JCRC)
+* Inmate Support Virginia
+* Interfaith Action for Human Rights (IAHR)
+* HALT Solitary
+* Jewish Community Relations Council of Just Future Project
+* Justice & Witness Action Network- VA,
+* United Church of Christ Central Atlantic Conference
+* LatinoJustice PRLDEF
+* NAACP Loudoun
+* National Association of Social Workers
+* National Association of Social Workers, Virginia Chapter
+* National Religious Campaign Against Torture
+* No Left Turns
+* Resource Information Help for the
+* Disadvantaged and Disenfranchised (RIHD)
+* RISE for Youth
+* RVA Health Alliance for Social Justice and Equity
+* Social Action Linking Together (SALT)
+* Social Workers and Allies Against Solitary Confinement
+* The Humanization Project
+* The Sentencing Project
+* Unitarian Universalist Legislative Ministry of Virginia
+* Unlock the Box Campaign
+* Virginia CURE
+* Virginia Defenders for Freedom, Justice & Equality
+* Virginia Justice Democrats
+* Virginia Justice for Life
+* Virginia Justice Alliance
+* Virginia Prisons Accountability Committee
+* Virginia Prisoner Of Conscience
+* Virginia Prison Justice Network
+* WJCC Coalition for Community Justice
+* 40 Strong
+
+=== Opposed ===
+
+* The Virginia Department of Corrections
