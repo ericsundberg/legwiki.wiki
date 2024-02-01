@@ -234,6 +234,7 @@ The callers read from a script, with verbiage my Chief of Staff tells me, sounds
 
 Here’s what was said by the callers:
 
+<hr>
 
 1. I am your constituent (in at least one case this was proven false).
 
@@ -245,12 +246,13 @@ Here’s what was said by the callers:
 
 5. This bill would require staff to work on weekends.
 
-6. This bill will cause an enormous fiscal impact.
+6. This bill will have an enormous fiscal impact.
 
 7. We need more time to collect data.
 
 8. We are already in compliance with § 53.1-39.2.
 
+<hr>
 
 Let’s focus briefly on the last point: “we are already in compliance with § 53.1-39.2.”
 
