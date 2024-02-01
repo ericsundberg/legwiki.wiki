@@ -1,3 +1,15 @@
+== Statement for Rules ==
+
+In recognition of the indomitable spirit, resilience, and invaluable contributions of Black women throughout Virginia's history, this resolution designates April, beginning in 2024 and every subsequent year, as Black Women's History Month in the Commonwealth of Virginia.
+
+Black women, often overlooked and underappreciated, have played pivotal roles in shaping our state's history, challenging the dual barriers of race and gender. From figures like Mary Elizabeth Bowser, who risked her life as a spy during the Civil War, to modern-day trailblazers advocating for equity, like Evelyn Thomas Butts, these women have left an indelible mark on our society.
+
+We honor the legacies of Rosa Dixon Bowser, Lucy Simms, Barbara Rose Johns, and countless others who've enriched our state's heritage. Black Women's History Month serves as a reminder of their achievements and inspires us to address ongoing inequities faced by Black women.
+
+By passing this resolution, the General Assembly underscores its commitment to recognizing and celebrating the remarkable contributions of Black women in Virginia, today and for generations to come.
+
+== Talking Points ==
+
 Recognition of Overlooked Contributions: Black women have made significant contributions to society in various fields, including civil rights, literature, science, politics, and the arts. Establishing a dedicated month for them would help ensure that their accomplishments are acknowledged and celebrated.
 
 1. Educational Value: Black Women's History Month can serve as an educational tool to raise awareness about the often underrepresented history of Black women. It can encourage the inclusion of their stories and experiences in school curricula and help promote a more inclusive and diverse educational system.
