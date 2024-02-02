@@ -228,8 +228,36 @@ In essence, this bill would help those living in Virginia with sickle cell disea
 * The Commissioner may enter into reciprocal data-sharing agreements with other sickle cell disease registries, allowing the exchange of information while ensuring confidentiality.
 
 
-=== House Committee Statement ===
-n/a
+=== Appropriations Subcommittee Statement ===
+
+Thank you Mr. Chair,
+
+HB252 is a bill to create a sickle cell registry maintained by the State Health Commissioner. The bill has a Budget Item 283 #8h, designating $150,000 in FY25 and FY26.
+
+Combatting sickle cell anemia is a long overdue issue which has disproportionately affected Black Virginians.
+
+In the United States 1 in every 365 babies will be born with sickle cell disease. For White babies that chance is 1 in 333; for Black babies that chance is 1 in 13.
+
+The registry will provide much needed help to sufferers, connecting those with the disease to resources on healthcare, behavioral health, clinical trails, and more.
+
+This is a painful disease; but it's a disease we can do something about.
+
+This would have a fiscal impact that comes from the need to hire additional staff within the Health Commissioners office. But its a worthwhile and worthy expense.
+
+I hope it will be the will of this body to report the bill to full commitee.
+
+<hr>
+
+Item 283 #8h
+First Year - FY2025	Second Year - FY2026	
+Health and Human Resources
+Department of Health	$150,000	$150,000	GF
+
+Language
+Page 315, line 47, strike "$35,292,057" and insert "$35,442,057".
+Page 315, line 47, strike "$35,292,057" and insert "$35,442,057".
+
+
 
 === Floor Statement ===
 n/a
