@@ -1,0 +1,96 @@
+= HB 662 Towing; registration for tow truck drivers and obtaining Driver Authorization Document, penalty. =
+
+== Status ==
+{| class="wikitable" cellspacing="0" cellpadding="0" style="min-height: 20px;"
+|-
+| colspan="7" | House
+| colspan="7" | Senate
+| rowspan="3" | Conference
+| rowspan="3" | Governor
+|-
+| colspan="4" | Committee
+| colspan="3" | Floor
+| colspan="4" | Committee
+| colspan="3" | Floor
+|-
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+|-
+| Transportation
+| Innovations (Ad Hoc)
+| Carried over
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|}
+
+== Overview ==
+
+=== Summary as Introduced ===
+Sales tax; additional local tax for schools; Stafford County. Adds Stafford County to the list of localities that are authorized to impose an additional local sales tax at a rate not to exceed one percent in order to provide revenue for the construction or renovation of schools.
+
+=== Patrons ===
+
+==== House Patrons ====
+* Joshua G. Cole (chief patron)
+* Candi Mundon King
+
+==== Senate Patrons ====
+*None
+
+=== Full Text ===
+'''01/03/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB193 prefiled and ordered printed; offered 01/10/24 24101991D] [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB193+pdf PDF]
+
+=== History ===
+* '''01/03/24  House:''' Prefiled and ordered printed; offered 01/10/24 24101991D
+* '''01/03/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+com+H10 Referred to Committee on Finance]
+* '''02/02/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+sub+H10003 House: Assigned Finance sub: Subcommittee #3]
+
+== Impact Statement ==
+
+This bill, [https://lis.virginia.gov/cgi-bin/legp604.exe?241+oth+HB193F161+PDF HB193], has a fiscal impact statement from the Department of Taxation.
+
+== Language ==
+
+The language of [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB193 HB193] can be viewed here.
+
+== Opening Statement ==
+
+=== House Subcommittee Statement ===
+n/a
+
+=== House Committee Statement ===
+n/a
+
+=== Floor Statement ===
+n/a
+
+=== Senate Subcommittee Statement ===
+n/a
+
+=== Senate Committee Statement ===
+n/a
+
+== Support and Opposition ==
