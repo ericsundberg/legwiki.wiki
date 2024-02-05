@@ -49,25 +49,23 @@
 == Overview ==
 
 === Summary as Introduced ===
-High-occupancy toll lanes; disabled veteran license plates. Provides that, on Interstate 95, vehicles displaying a disabled veteran license plate meet the high-occupancy requirement for high-occupancy toll lanes, regardless of the number of occupants in the vehicle.
+Towing; registration for tow truck drivers; Driver Authorization Document; penalty. Requires tow truck drivers, prior to registration or the first renewal on or after January 1, 2025, with the Department of Criminal Justice Services, to obtain a Driver Authorization Document, for which such drivers must take instructional courses, the requirements for which are set forth in the bill, and complete a drug test. The bill has a delayed effective date of January 1, 2025.
 
 === Patrons ===
 
 ==== House Patrons ====
 *Joshua G. Cole (chief patron)
-*Candi Mundon King (chief co-patron)
-*Rozia A. Henson, Jr.
 
 ==== Senate Patrons ====
 *None
 
 === Full Text ===
-'''01/01/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB135 Prefiled and ordered printed; offered 01/10/24 24102704D] [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB135+pdf PDF]
+'''01/09/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB662 prefiled and ordered printed; offered 01/09/24 24102704D] [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB662+pdf PDF]
 
 === History ===
-* '''01/01/24  House:''' Prefiled and ordered printed; offered 01/10/24 24102704D
-* '''01/01/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+com+H19 Referred to Committee on Transportation]
-* '''01/16/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+sub+H19002 House: Assigned Transportation sub: Transportation Infrastructure and Funding]
+* '''01/09/24  House:''' Prefiled and ordered printed; offered 01/10/24 24102704D
+* '''01/09/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+com+H19 Referred to Committee on Transportation]
+* '''01/26/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+sub+H19002 House: Assigned Transportation sub: Innovations (Ad Hoc)]
 
 == Impact Statement ==
 
