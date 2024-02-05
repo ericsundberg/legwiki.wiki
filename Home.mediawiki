@@ -2,6 +2,8 @@ Welcome to the Del. Joshua G. Cole's LegWiki.
 
 = 2024 Session =
 
+== House Bills ==
+
 [[HB135|HB 135 High-occupancy toll (HOT) lanes; disabled veteran license plates.]]
 
 [[HB163|HB 163 Higher educational institutions, public; student identification cards, contact information.]]
@@ -46,9 +48,13 @@ HB 1317 Public schools; transfer and management of scholastic records, disclosur
 
 [[HB1423|HB 1423 Department of Medical Assistance Services; publication of information related to home care service.]]
 
+== House Joint Resolutions ==
+
 [[HJ8|HJ 8 Black Women's History Month; designating as April 2024 and each succeeding year thereafter.]]
 
 [[HJ17|HJ 17 Disability Pride Month.]]
+
+== House Resolutions ==
 
 [[HR15|HR 15 Commending Michael Charles Huntley II.]]
 
