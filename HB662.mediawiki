@@ -69,9 +69,9 @@ Towing; registration for tow truck drivers; Driver Authorization Document; penal
 
 == Impact Statement ==
 
-This bill, [https://lis.virginia.gov/cgi-bin/legp604.exe?241+oth+HB135F122+PDF HB135], has a fiscal impact statement.
+This bill, [https://lis.virginia.gov/cgi-bin/legp604.exe?241+oth+HB135F122+PDF HB662], has a fiscal impact statement.
 
-1. '''Bill Number:''' HB 135
+1. '''Bill Number:''' HB 662
 
 '''House of Origin''' {| class="wikitable"
 |-
