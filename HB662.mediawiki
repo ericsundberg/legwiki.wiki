@@ -1,0 +1,144 @@
+= HB 135 High-occupancy toll (HOT) lanes; disabled veteran license plates =
+
+== Status ==
+{| class="wikitable" cellspacing="0" cellpadding="0" style="min-height: 20px;"
+|-
+| colspan="7" | House
+| colspan="7" | Senate
+| rowspan="3" | Conference
+| rowspan="3" | Governor
+|-
+| colspan="4" | Committee
+| colspan="3" | Floor
+| colspan="4" | Committee
+| colspan="3" | Floor
+|-
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+|-
+| Transportation
+| Transportation and Infrastructure Funding
+| On Agenda (1/23/24)
+|
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|}
+
+== Overview ==
+
+=== Summary as Introduced ===
+High-occupancy toll lanes; disabled veteran license plates. Provides that, on Interstate 95, vehicles displaying a disabled veteran license plate meet the high-occupancy requirement for high-occupancy toll lanes, regardless of the number of occupants in the vehicle.
+
+=== Patrons ===
+
+==== House Patrons ====
+*Joshua G. Cole (chief patron)
+*Candi Mundon King (chief co-patron)
+*Rozia A. Henson, Jr.
+
+==== Senate Patrons ====
+*None
+
+=== Full Text ===
+'''01/01/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB135 Prefiled and ordered printed; offered 01/10/24 24102704D] [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB135+pdf PDF]
+
+=== History ===
+* '''01/01/24  House:''' Prefiled and ordered printed; offered 01/10/24 24102704D
+* '''01/01/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+com+H19 Referred to Committee on Transportation]
+* '''01/16/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+sub+H19002 House: Assigned Transportation sub: Transportation Infrastructure and Funding]
+
+== Impact Statement ==
+
+This bill, [https://lis.virginia.gov/cgi-bin/legp604.exe?241+oth+HB135F122+PDF HB135], has a fiscal impact statement.
+
+1. '''Bill Number:''' HB 135
+
+'''House of Origin''' {| class="wikitable"
+|-
+! Stage !! Status
+|-
+| Introduced || ✔
+|-
+| Substitute || 
+|-
+| Engrossed ||
+|}
+
+
+'''Second House''' {| class="wikitable"
+|-
+! Stage !! Status
+|-
+| In Committee ||
+|-
+| Substitute ||
+|-
+| Enrolled ||
+|}
+
+2. '''Patron:''' Cole
+
+3. '''Committee:''' Transportation
+
+4. '''Title:''' Towing; registration for tow truck drivers; Driver Authorization Document; penalty. 
+
+5. '''Summary:'''
+ Requires tow truck drivers, prior to registration or the first renewal on or after January 1, 2025, with the Department of Criminal Justice Services (DCJS), to obtain a Driver Authorization Document, for which such drivers must take instructional courses, the requirements for which are set forth in the bill, and to complete a drug test. The bill has a delayed effective date of January 1, 2025. 
+
+6. '''Budget Amendment Necessary:''' No.
+
+7. '''Fiscal Impact Estimates:''' Preliminary. See item 8.
+
+8. '''Fiscal Implications:'''
+According to DCJS, any fiscal impact to the agency is expected to be minimal or offset by fees generated. 
+
+9. '''Specific Agency or Political Subdivisions Affected:''' Department of Criminal Justice Services. 
+
+10. '''Technical Amendment Necessary:''' No.
+
+11. '''Other Comments:''' None.
+
+== Language ==
+
+The language of [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB662 HB662] can be viewed here.
+
+== Opening Statement ==
+
+=== House Subcommittee Statement ===
+n/a
+
+=== House Committee Statement ===
+n/a
+
+=== Floor Statement ===
+n/a
+
+=== Senate Subcommittee Statement ===
+n/a
+
+=== Senate Committee Statement ===
+n/a
+
+== Support and Opposition ==
