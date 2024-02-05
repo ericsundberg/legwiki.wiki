@@ -130,44 +130,44 @@ n/a
 
 == Potential Questions ==
 
-Q: What motivated the bill and its specific aim?
+Q: What motivated the bill and its specific aim?<br>
 
 R: 
 * Bill aims to improve scholastic and disciplinary record sharing.
 * Motivated by the need for smoother student transitions.
 <hr>
-Q: Explain current record transfer system and shortcomings.
+Q: Explain current record transfer system and shortcomings.<br>
 R:
 * Current law limits record sharing to the current division.
 * Shortcoming: Hindrance in informed student transitions.
 <hr>
-Q: How will the bill enhance record exchange?
+Q: How will the bill enhance record exchange?<br>
 R:
 * Extends record-sharing obligation between divisions.
 * Benefits: Better support, safety, and smoother transitions.
 * Drawback prevention: Privacy regulations compliance.
 <hr>
-Q: What safeguards ensure privacy when transferring disciplinary records?
+Q: What safeguards ensure privacy when transferring disciplinary records?<br>
 R:
 * Emphasizes compliance with FERPA and privacy laws.
 * Encourages secure data transfer methods.
 <hr>
-Q: How does the bill affect students transferring between divisions?
+Q: How does the bill affect students transferring between divisions?<br>
 R: Promotes smoother transitions and easier access to records.
 <hr>
-Q: What are the potential challenges for school divisions?
+Q: What are the potential challenges for school divisions?<br>
 R: Potential administrative and logistical challenges.
 <hr>
-Q: Did you consult with educators or stakeholders?
+Q: Did you consult with educators or stakeholders?<br>
 R: We consulted with the School Board of Stafford County.
 <hr>
-Q: Are there financial implications for divisions?
+Q: Are there financial implications for divisions?<br>
 R: This bill should not add fiscal impacts.
 <hr>
-Q: Can you provide examples of positive impacts?
+Q: Can you provide examples of positive impacts?<br>
 R: Enhanced support, safety, and transition experience.
 <hr>
-Q: What's the expected implementation timeline?
+Q: What's the expected implementation timeline?<br>
 R: Implementation timeline not specified in the bill.
 
 == Support and Opposition ==
