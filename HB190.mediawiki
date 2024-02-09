@@ -27,7 +27,7 @@
 | 3rd
 |-
 | ✔
-| 
+| On agenda (2/9)
 | 
 | 
 | 
@@ -122,7 +122,41 @@ The language of [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB190 HB19
 n/a
 
 === House Committee Statement ===
-n/a
+
+Thank you, Madam Chair.
+
+HB190 aims to prohibit the energy companies which profit from ratepayers, '''our constituents''', from contributing to the political campaigns and committees of the government officials tasked with regulating them.
+
+Opposition will state that the bill is:
+* Unconstitutional;
+* But ''Buckley v. Valeo'' clearly established it is within the government's interest to regulate campaign contributions to limit '''real or perceived'''' ''quid pro quo'' (favor for favor) corruption.
+
+Opposition will state that the bill is:
+* Discriminatory;
+* But this bill serves to end permitted discrimination against the masses; discrimination against the citizens who can only afford to ''"voice"'' their free speech as far as their very limited wealth can afford. This bill is an equalizer.
+
+Opposition will state that the bill is:
+* Unprecedented;
+* But New York prohibits corporate contributions;
+* Connecticut prohibits public service company contributions;
+* New Jersey has restrictions and regulations on public utility company contributions;
+* California has multiple restrictions on contributions, including from public utility companies; and 
+* Florida prohibits several industries from making contributions, including public utility companies;
+* Forget '''red states and blue states''', this is a '''democracy''' issue.
+
+I encourage my colleagues to consider our role in ensuring fairness in campaigns and in democracy.
+
+I'm a big comic book fan, and sometimes a comic can be downright philosophical. 
+
+Some would quote James Madison, "if men were angels, no government would be necessary."
+
+However, I think this quote works best though: "who watches the watchmen?"
+
+And because I'm a preacher you know I need to sneak in some scripture:
+
+Proverbs 22:16: "One who oppresses the poor to increase his wealth and one who gives gifts to the rich—both come to poverty."
+
+I hope it be the will of the body to report the bill and pass it to the floor for first reading.
 
 === Floor Statement ===
 n/a
@@ -135,4 +169,6 @@ n/a
 
 == Support and Opposition ==
 
-No support or opposition is currently noted.
+=== Support ===
+
+* Clean Virginia
