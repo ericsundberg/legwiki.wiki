@@ -423,8 +423,59 @@ n/a
 === Senate Committee Statement ===
 n/a
 
-== Talking Points ==
+== Potential Questions ==
 
+Q: What does the solitary confinement bill aim to accomplish?
+
+R: Here is the response:
+* The bill aims to restrict the use of isolated confinement in state correctional facilities, with exceptions.
+* It emphasizes trying less restrictive measures before resorting to isolation.
+* Regular reviews and evaluations are required for inmates placed in isolation.
+
+<hr>
+
+Q: How often will incarcerated individuals in solitary confinement be reviewed?
+
+R: Here is the response:
+* Incarcerated individuals in solitary confinement must be reviewed every 48 hours.
+* This ensures that their placement in isolation is regularly assessed for its necessity.
+* The goal is to prevent unnecessary or prolonged isolation.
+
+<hr>
+
+Q: What steps must be taken before placing an inmate in solitary confinement for their own protection?
+
+R: Here is the response:
+* Before resorting to solitary confinement for an inmate's protection, administrators must first try placing them in a less restrictive setting.
+* This could involve transferring them to another institution or a special-purpose housing unit for individuals facing similar threats.
+* The bill emphasizes the importance of exhausting less severe measures before isolation.
+
+<hr>
+
+Q: How quickly must incarcerated individuals receive medical and mental health evaluations upon placement in solitary confinement?
+
+R: Here is the response:
+* Inmates placed in solitary confinement must receive medical and mental health evaluations from certified professionals within one working day.
+* This prompt evaluation ensures that their health and well-being are prioritized.
+* Early assessment can also identify any urgent medical or mental health needs.
+
+<hr>
+
+Q: What are the requirements for formal reviews of an inmate's placement in solitary confinement?
+
+R: Here is the response:
+* Formal reviews of an inmate's placement in solitary confinement must be conducted in their presence.
+* Administrative officials must inform the inmate of the reasons they believe isolation is still necessary.
+* The inmate has the opportunity to respond to these reasons, and a formal ruling must be provided within 24 hours.
+
+<hr>
+
+Q: How does the bill address the notification process for solitary confinement placements?
+
+R: Here is the response:
+* The bill mandates that facility administrators must notify regional authorities in writing within 24 hours of placing an inmate in solitary confinement.
+* This ensures oversight and accountability regarding the use of isolation.
+* Prompt notification allows regional authorities to monitor and address any concerns regarding solitary confinement placements.
 
 == Support and Opposition ==
 
