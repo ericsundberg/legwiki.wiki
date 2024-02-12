@@ -477,6 +477,31 @@ R: Here is the response:
 * This ensures oversight and accountability regarding the use of isolation.
 * Prompt notification allows regional authorities to monitor and address any concerns regarding solitary confinement placements.
 
+Q: Does this bill prohibit inmates from getting medical services?
+
+R: Here is the response:
+* No, this bill does not prohibit inmates from accessing medical services.
+* In fact, it mandates that inmates placed in solitary confinement receive prompt medical and mental health evaluations within one working day.
+* Ensuring access to medical care is a fundamental aspect of the bill's provisions.
+
+<hr>
+
+Q: Does this bill allow inmates to request solitary confinement?
+
+R: Here is the response:
+* No, this bill does not allow inmates to request solitary confinement.
+* However, it ensures that if an inmate is placed in solitary confinement, certain rights and procedures are followed, including regular reviews and evaluations.
+* The decision to place an inmate in solitary confinement rests with facility administrators.
+
+<hr>
+
+Q: Does this bill cause prison workers to work longer?
+
+R: Here is the response:
+* It should not. This bill essentially codifies what is already in practice in the DOC's policies, which they have created for themselves.
+* Therefore, the bill doesn't introduce new practices that would inherently require prison workers to work longer hours.
+* Instead, it establishes clear guidelines and procedures regarding solitary confinement, which should not significantly impact the workload of prison workers.
+
 == Support and Opposition ==
 
 === Supporting ===
