@@ -30,13 +30,13 @@
 |-
 | Education
 | K-12
-| On Agenda (1/23/24)
-|
-| 
-| 
-| 
-| 
-| 
+| Reported (7-Y 1-N)
+| Reported (13-Y 8-N)
+| ✓
+| ✓
+| Passed (56-Y 44-N)
+| Education and Health
+| Sub: Public Education
 | 
 | 
 | 
