@@ -33,9 +33,9 @@
 | K-12
 | Reported to full (Y-9, N-1)
 | Reported to floor (Y-18, N-0)
-| 
-| 
-| 
+| ✓
+| ✓
+| Block Vote (100-Y 0-N)
 | 
 | 
 | 
@@ -145,7 +145,34 @@ I hope it would be the pleasure of the body to engross and pass the bill on to i
 n/a
 
 === Senate Committee Statement ===
-n/a
+
+Thank you Madam Chair,
+
+HB355 would require a school board to provide a written verification of employment within 10 working days of receipt of the request from a former employee.
+
+The intent of this change is largely clerical. 
+
+The county wants to ensure the best educators are being hired — that goal can be slowed if necessary employment history is not transferred in a timely-fashion. 
+
+The hiring process requires thorough background checks, which includes verification of prior employment, to determine suitability for employment. 
+
+Currently, the Code does not define a required time period in which verification must be provided. This bill sets that time period to 10 working days.
+
+This change intends to reduce hiring delays of job candidates.
+
+As many of you are well aware, Stafford county, and many other localities are currently experiencing a teacher shortage. This alleviates on protentional stalling point in the process. 
+
+Enacting this 10 day verification process will:
+
+1. Ensure the quality staff for our school systems
+
+2. Streamline the process of onboarding the candidates
+
+3. Set an expectation to receive verified records in a timely manner
+
+I hope it is the will of the subcommittee to report the bill to full committee.
+
+This bill passed the House unanimously—so I hope it would be the will of the body to report this bill; thank you.
 
 == Support and Opposition ==
 
