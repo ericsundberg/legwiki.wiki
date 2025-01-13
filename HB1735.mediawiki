@@ -1,4 +1,4 @@
-= HB 135 High-occupancy toll (HOT) lanes; disabled veteran license plates =
+= HB 1735 Voter registration; time period for closing registration records before certain elections. =
 
 == Status ==
 {| class="wikitable" cellspacing="0" cellpadding="0" style="min-height: 20px;"
@@ -28,9 +28,9 @@
 | 2nd
 | 3rd
 |-
-| Transportation
-| Transportation and Infrastructure Funding
-| On Agenda (1/23/24)
+| Privileges and Elections 
+| Election Administration
+| On Agenda (1/13/25)
 |
 | 
 | 
@@ -49,14 +49,14 @@
 == Overview ==
 
 === Summary as Introduced ===
-High-occupancy toll lanes; disabled veteran license plates. Provides that, on Interstate 95, vehicles displaying a disabled veteran license plate meet the high-occupancy requirement for high-occupancy toll lanes, regardless of the number of occupants in the vehicle.
+Voter registration; time period for closing registration records before certain elections. Reduces from 21 to 10 days the number of days during which registration records are closed before primary and general elections and from 13 to 10 days the number of days during which registration records are closed before special elections that are not called by the Governor, Speaker of the House of Delegates, or President pro tempore of the Senate.
 
 === Patrons ===
 
 ==== House Patrons ====
 *Joshua G. Cole (chief patron)
-*Candi Mundon King (chief co-patron)
-*Rozia A. Henson, Jr.
+*Marcia S. "Cia" Price (chief co-patron)
+*Bonita G. Anthony
 
 ==== Senate Patrons ====
 *None
