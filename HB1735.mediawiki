@@ -134,9 +134,9 @@ Prefiled January 1, 2024
 
 ''A BILL to amend and reenact § [[http://law.lis.virginia.gov/vacode/33.2-500|33.2-500]] of the Code of Virginia, relating to high-occupancy toll lanes; disabled veteran license plates.''
 ----------
-Patrons-- Cole, Mundon King and Henson
+Patrons-- Cole
 ----------
-Referred to Committee on Transportation
+Referred to Committee on Privileges and Elections
 ----------
 
 '''Be it enacted by the General Assembly of Virginia:'''
@@ -154,7 +154,7 @@ A. In any county, city, or town in which an election is being held, the registra
 === House Subcommittee Statement ===
 Madam Chair and members,
 
-Under current law, Virginia poll books close 21 days prior to primary and general elections and 13 days before special elections for new traditional voter registrations. This timeline was originally established to give Registrars adequate time to prepare the voter rolls before Election Day. However, circumstances have changed. With voter registration lists now being digital and Virginia implementing a form of automatic voter registration through the DMV, the same amount of preparation time is no longer required.
+Under current law, Virginia poll books close 21 days prior to primary and general elections and 13 days before special elections for new traditional voter registrations. This timeline was originally established to give Registrars adequate time to prepare the voter rolls before Election Day. However, circumstances have changed. 89,362 same day provisional ballots cast last year. With voter registration lists now being digital and Virginia implementing a form of automatic voter registration through the DMV, the same amount of preparation time is no longer required.
 
 Moreover, with Virginia’s same-day voter registration, individuals who register after the books close must go through the same-day voter registration process during early voting or on Election Day. This often results in more voters needing to cast provisional ballots. By extending the registration period, this bill would enable more qualified citizens to register and vote using a regular ballot, facilitating a smoother process for both voters and the Voter Registrar’s Office.
 
