@@ -1,0 +1,177 @@
+= HB 135 High-occupancy toll (HOT) lanes; disabled veteran license plates =
+
+== Status ==
+{| class="wikitable" cellspacing="0" cellpadding="0" style="min-height: 20px;"
+|-
+| colspan="7" | House
+| colspan="7" | Senate
+| rowspan="3" | Conference
+| rowspan="3" | Governor
+|-
+| colspan="4" | Committee
+| colspan="3" | Floor
+| colspan="4" | Committee
+| colspan="3" | Floor
+|-
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+|-
+| Transportation
+| Transportation and Infrastructure Funding
+| On Agenda (1/23/24)
+|
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|}
+
+== Overview ==
+
+=== Summary as Introduced ===
+High-occupancy toll lanes; disabled veteran license plates. Provides that, on Interstate 95, vehicles displaying a disabled veteran license plate meet the high-occupancy requirement for high-occupancy toll lanes, regardless of the number of occupants in the vehicle.
+
+=== Patrons ===
+
+==== House Patrons ====
+*Joshua G. Cole (chief patron)
+*Candi Mundon King (chief co-patron)
+*Rozia A. Henson, Jr.
+
+==== Senate Patrons ====
+*None
+
+=== Full Text ===
+'''01/01/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB135 Prefiled and ordered printed; offered 01/10/24 24102704D] [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB135+pdf PDF]
+
+=== History ===
+* '''01/01/24  House:''' Prefiled and ordered printed; offered 01/10/24 24102704D
+* '''01/01/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+com+H19 Referred to Committee on Transportation]
+* '''01/16/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+sub+H19002 House: Assigned Transportation sub: Transportation Infrastructure and Funding]
+
+== Impact Statement ==
+
+This bill, [https://lis.virginia.gov/cgi-bin/legp604.exe?241+oth+HB135F122+PDF HB135], has a fiscal impact statement.
+
+1. '''Bill Number:''' HB 135
+
+'''House of Origin''' {| class="wikitable"
+|-
+! Stage !! Status
+|-
+| Introduced || ✔
+|-
+| Substitute || 
+|-
+| Engrossed ||
+|}
+
+
+'''Second House''' {| class="wikitable"
+|-
+! Stage !! Status
+|-
+| In Committee ||
+|-
+| Substitute ||
+|-
+| Enrolled ||
+|}
+
+2. '''Patron:''' Cole
+
+3. '''Committee:''' Transportation
+
+4. '''Title:''' High-occupancy toll lanes; disabled veteran license plates.
+
+5. '''Summary:'''
+Provides that, on Interstate 95, vehicles displaying a disabled veteran license plate meet the high-occupancy requirement for high-occupancy toll lanes, regardless of the number of occupants in the vehicle.
+
+6. '''Budget Amendment Necessary:''' No.
+
+7. '''Fiscal Impact Estimates:''' Preliminary. See item 8.
+
+8. '''Fiscal Implications:'''
+It is anticipated that this will not have a state fiscal impact to the Virginia Department of Transportation.
+
+9. '''Specific Agency or Political Subdivisions Affected:''' Virginia Department of Transportation.
+
+10. '''Technical Amendment Necessary:''' No.
+
+11. '''Other Comments:''' None.
+
+== Language ==
+
+The language of [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB135 HB135] can be viewed here.
+
+24102704D
+
+'''HOUSE BILL NO. 135'''
+
+Offered January 10, 2024
+
+Prefiled January 1, 2024
+
+''A BILL to amend and reenact § [[http://law.lis.virginia.gov/vacode/33.2-500|33.2-500]] of the Code of Virginia, relating to high-occupancy toll lanes; disabled veteran license plates.''
+----------
+Patrons-- Cole, Mundon King and Henson
+----------
+Referred to Committee on Transportation
+----------
+
+'''Be it enacted by the General Assembly of Virginia:'''
+
+1. That § [[http://law.lis.virginia.gov/vacode/24.2-416|24.2-416]] of the Code of Virginia is amended and reenacted as follows:
+
+'''§ [[http://law.lis.virginia.gov/vacode/24.2-416|24.2-416]]. Definitions.'''
+
+As used in this chapter, unless the context requires a different meaning:
+
+A. In any county, city, or town in which an election is being held, the registration records shall be closed for the purpose of registering voters on the election day and during the period in advance of the election as provided in this section. The registration records shall be closed during the <s>21</s> 10 days before a primary or general election. If the registration records have not been closed previously for a primary or general election, they shall be closed during the six days before a special election called by the Governor, Speaker of the House of Delegates, or President pro tempore of the Senate, or pursuant to rule or resolution of either house of the General Assembly and during the <s>13</s> 10 days before any other special election.
+
+== Opening Statement ==
+
+=== House Subcommittee Statement ===
+Madam Chair and members,
+
+Under current law, Virginia poll books close 21 days prior to primary and general elections and 13 days before special elections for new traditional voter registrations. This timeline was originally established to give Registrars adequate time to prepare the voter rolls before Election Day. However, circumstances have changed. With voter registration lists now being digital and Virginia implementing a form of automatic voter registration through the DMV, the same amount of preparation time is no longer required.
+
+Moreover, with Virginia’s same-day voter registration, individuals who register after the books close must go through the same-day voter registration process during early voting or on Election Day. This often results in more voters needing to cast provisional ballots. By extending the registration period, this bill would enable more qualified citizens to register and vote using a regular ballot, facilitating a smoother process for both voters and the Voter Registrar’s Office.
+
+Importantly, these changes will not adversely affect early voting or absentee voting processes in any way.
+
+The Voter Registrars Association of Virginia strongly supports HB 1735, and I urge you to join them in backing this important bill.
+
+=== House Committee Statement ===
+n/a
+
+=== Floor Statement ===
+n/a
+
+=== Senate Subcommittee Statement ===
+n/a
+
+=== Senate Committee Statement ===
+n/a
+
+== Support and Opposition ==
