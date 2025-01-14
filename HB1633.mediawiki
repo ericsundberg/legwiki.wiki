@@ -127,7 +127,7 @@ The language of [https://lis.virginia.gov/bill-details/20251/HB1633/text/HB1633 
 === House Subcommittee Statement ===
 
 Madam Chair, members of the committee…
-<br>
+<br><br>
 I stand before you to introduce House Bill 1633, a legislative proposal aimed at enhancing healthcare coverage for individuals who stutter. This bill mandates that health insurance carriers in Virginia provide coverage for both habilitative and rehabilitative speech therapy specifically targeting stuttering.
 <br><br>
 <b>This bill establishes:</b><br><br>
@@ -142,7 +142,7 @@ Stuttering is a speech disorder that can significantly impact an individual’s 
 <br><br>
 <b>Conclusion:</b>
 <br><br>
-House Bill 1633 represents a commitment to improving the lives of Virginians who stutter by ensuring access to necessary speech therapy services. I urge you all to support this bill, reflecting our shared dedication to comprehensive and equitable healthcare for all residents of the Commonwealth.
+House Bill 1633 represents an overdue step towards comprehensive and equitable coverage for all . I urge you all to support this bill, reflecting our shared dedication to comprehensive and equitable healthcare for all residents of the Commonwealth.
 <br><br>
 Thank you.
 
