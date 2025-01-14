@@ -62,11 +62,6 @@ Health insurance; coverage for speech therapy as a treatment for stuttering. Req
 === Full Text ===
 '''01/01/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB135 Prefiled and ordered printed; offered 01/10/24 24102704D] [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB135+pdf PDF]
 
-=== History ===
-* '''01/01/24  House:''' Prefiled and ordered printed; offered 01/10/24 24102704D
-* '''01/01/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+com+H19 Referred to Committee on Transportation]
-* '''01/16/24  House:''' [https://lis.virginia.gov/cgi-bin/legp604.exe?241+sub+H19002 House: Assigned Transportation sub: Transportation Infrastructure and Funding]
-
 == Impact Statement ==
 
 This bill, [https://lis.virginia.gov/cgi-bin/legp604.exe?241+oth+HB135F122+PDF HB135], has a fiscal impact statement.
