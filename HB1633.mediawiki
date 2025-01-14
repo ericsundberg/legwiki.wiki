@@ -127,9 +127,9 @@ The language of [https://lis.virginia.gov/bill-details/20251/HB1633/text/HB1633 
 === House Subcommittee Statement ===
 1. Mandatory Coverage: Health insurance plans offering habilitative and rehabilitative services must cover speech therapy for stuttering, regardless of whether it is developmental or caused by other conditions.<br>
 2. No Limits on Coverage:<Br>
-	• Prohibits annual benefit limits or restrictions on the number of therapy visits.<br>
-	• Coverage cannot be limited based on the cause of the stuttering.<br>
-	• Excludes the application of prior authorization or utilization review requirements.<br>
+&nbsp;• Prohibits annual benefit limits or restrictions on the number of therapy visits.<br>
+&nbsp;• Coverage cannot be limited based on the cause of the stuttering.<br>
+&nbsp;• Excludes the application of prior authorization or utilization review requirements.<br>
 3. Exemptions: Certain policies, such as short-term, travel, or limited disease policies, are not subject to this requirement.<br>
 4. Cost Consideration: If the federal government mandates the Commonwealth to bear additional costs due to this law, the implementation will be delayed until the financial obligation is waived.<br>
 5. Effective Date: The changes will apply to policies delivered, issued, or renewed on or after January 1, 2026. <br>
