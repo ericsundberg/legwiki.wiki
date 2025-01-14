@@ -127,23 +127,23 @@ The language of [https://lis.virginia.gov/bill-details/20251/HB1633/text/HB1633 
 === House Subcommittee Statement ===
 
 Madam Chair, members of the committee…
-
+<br>
 I stand before you to introduce House Bill 1633, a legislative proposal aimed at enhancing healthcare coverage for individuals who stutter. This bill mandates that health insurance carriers in Virginia provide coverage for both habilitative and rehabilitative speech therapy specifically targeting stuttering.
-
-Key Provisions of HB 1633:
+<br>
+Key Provisions of HB 1633:<br>
 	• Comprehensive Coverage: Health insurance plans will be required to include both habilitative and rehabilitative speech therapy for the treatment of stuttering.
 	• Elimination of Limitations: Such coverage will not be subject to annual benefit limits, restrictions on the number of visits to speech-language pathologists, or limitations based on the underlying cause of stuttering.
 	• Removal of Administrative Barriers: The bill prohibits the application of utilization review or management requirements, such as prior authorization or medical necessity determinations, for these speech therapy services.
 	• Implementation Timeline: These provisions will apply to health care plans delivered, issued for delivery, or renewed on and after January 1, 2026.
-<br>
+<br><br>
 <b>Rationale for the Bill:</b>
-<br>
+<br><br>
 Stuttering is a speech disorder that can significantly impact an individual’s communication abilities, self-esteem, and quality of life. Early and consistent speech therapy has been proven effective in mitigating the effects of stuttering, enabling individuals to communicate more freely and confidently. By ensuring that insurance plans cover these essential therapies without undue restrictions, we can provide critical support to those affected by stuttering, promoting their well-being and full participation in society.
-<br>
+<br><br>
 <b>Conclusion:</b>
-<br>
+<br><br>
 House Bill 1633 represents a commitment to improving the lives of Virginians who stutter by ensuring access to necessary speech therapy services. I urge you all to support this bill, reflecting our shared dedication to comprehensive and equitable healthcare for all residents of the Commonwealth.
-<br>
+<br><br>
 Thank you.
 
 === House Committee Statement ===
