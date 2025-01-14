@@ -55,8 +55,6 @@ Voter registration; time period for closing registration records before certain 
 
 ==== House Patrons ====
 *Joshua G. Cole (chief patron)
-*Marcia S. "Cia" Price (chief co-patron)
-*Bonita G. Anthony
 
 ==== Senate Patrons ====
 *None
@@ -122,45 +120,19 @@ It is anticipated that this will not have a state fiscal impact to the Virginia 
 
 == Language ==
 
-The language of [https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB135 HB135] can be viewed here.
-
-24102704D
-
-'''HOUSE BILL NO. 135'''
-
-Offered January 10, 2024
-
-Prefiled January 1, 2024
-
-''A BILL to amend and reenact § [[http://law.lis.virginia.gov/vacode/33.2-500|33.2-500]] of the Code of Virginia, relating to high-occupancy toll lanes; disabled veteran license plates.''
-----------
-Patrons-- Cole
-----------
-Referred to Committee on Privileges and Elections
-----------
-
-'''Be it enacted by the General Assembly of Virginia:'''
-
-1. That § [[http://law.lis.virginia.gov/vacode/24.2-416|24.2-416]] of the Code of Virginia is amended and reenacted as follows:
-
-'''§ [[http://law.lis.virginia.gov/vacode/24.2-416|24.2-416]]. Definitions.'''
-
-As used in this chapter, unless the context requires a different meaning:
-
-A. In any county, city, or town in which an election is being held, the registration records shall be closed for the purpose of registering voters on the election day and during the period in advance of the election as provided in this section. The registration records shall be closed during the <s>21</s> 10 days before a primary or general election. If the registration records have not been closed previously for a primary or general election, they shall be closed during the six days before a special election called by the Governor, Speaker of the House of Delegates, or President pro tempore of the Senate, or pursuant to rule or resolution of either house of the General Assembly and during the <s>13</s> 10 days before any other special election.
+The language of [https://lis.virginia.gov/bill-details/20251/HB1633/text/HB1633 HB1633] can be viewed here.
 
 == Opening Statement ==
 
 === House Subcommittee Statement ===
-Madam Chair and members,
-
-Under current law, Virginia poll books close 21 days prior to primary and general elections and 13 days before special elections for new traditional voter registrations. This timeline was originally established to give Registrars adequate time to prepare the voter rolls before Election Day. However, circumstances have changed. 89,362 same day provisional ballots cast last year. With voter registration lists now being digital and Virginia implementing a form of automatic voter registration through the DMV, the same amount of preparation time is no longer required.
-
-Moreover, with Virginia’s same-day voter registration, individuals who register after the books close must go through the same-day voter registration process during early voting or on Election Day. This often results in more voters needing to cast provisional ballots. By extending the registration period, this bill would enable more qualified citizens to register and vote using a regular ballot, facilitating a smoother process for both voters and the Voter Registrar’s Office.
-
-Importantly, these changes will not adversely affect early voting or absentee voting processes in any way.
-
-The Voter Registrars Association of Virginia strongly supports HB 1735, and I urge you to join them in backing this important bill.
+1. Mandatory Coverage: Health insurance plans offering habilitative and rehabilitative services must cover speech therapy for stuttering, regardless of whether it is developmental or caused by other conditions.
+2. No Limits on Coverage:
+	• Prohibits annual benefit limits or restrictions on the number of therapy visits.
+	• Coverage cannot be limited based on the cause of the stuttering.
+	• Excludes the application of prior authorization or utilization review requirements.
+3. Exemptions: Certain policies, such as short-term, travel, or limited disease policies, are not subject to this requirement.
+4. Cost Consideration: If the federal government mandates the Commonwealth to bear additional costs due to this law, the implementation will be delayed until the financial obligation is waived.
+5. Effective Date: The changes will apply to policies delivered, issued, or renewed on or after January 1, 2026 .
 
 === House Committee Statement ===
 n/a
