@@ -49,7 +49,7 @@
 == Overview ==
 
 === Summary as Introduced ===
-Voter registration; time period for closing registration records before certain elections. Reduces from 21 to 10 days the number of days during which registration records are closed before primary and general elections and from 13 to 10 days the number of days during which registration records are closed before special elections that are not called by the Governor, Speaker of the House of Delegates, or President pro tempore of the Senate.
+Health insurance; coverage for speech therapy as a treatment for stuttering. Requires health insurance carriers whose health care plans include coverage for habilitative services and rehabilitative services, as such terms are defined in the bill, to provide coverage for habilitative speech therapy and rehabilitative speech therapy, as such terms are defined in the bill, as a treatment for stuttering. The bill provides that such coverage is not (i) subject to any maximum annual benefit limit, including any limits on the number of visits an insured may make to a speech-language pathologist; (ii) limited based on the type of disease, injury, disorder, or other medical condition that resulted in the stuttering; or (iii) subject to utilization review or utilization management requirements, including prior authorization or a determination that the habilitative or rehabilitative speech therapy services are medically necessary. The bill applies to health care plans delivered, issued for delivery, or renewed on and after January 1, 2026.
 
 === Patrons ===
 
