@@ -130,10 +130,10 @@ Madam Chair, members of the committee…
 <br>
 I stand before you to introduce House Bill 1633, a legislative proposal aimed at enhancing healthcare coverage for individuals who stutter. This bill mandates that health insurance carriers in Virginia provide coverage for both habilitative and rehabilitative speech therapy specifically targeting stuttering.
 <br><br>
-<b>This bill establishes:</b><br>
-<b>• Comprehensive Coverage:</b> Health insurance plans will be required to include both habilitative and rehabilitative speech therapy for the treatment of stuttering.<br>
-<b>• Elimination of Limitations:</b> Such coverage will not be subject to annual benefit limits, restrictions on the number of visits to speech-language pathologists, or limitations based on the underlying cause of stuttering.<br>
-<b>• Removal of Administrative Barriers:</b> The bill prohibits the application of utilization review or management requirements, such as prior authorization or medical necessity determinations, for these speech therapy services.<BR>
+<b>This bill establishes:</b><br><br>
+<b>• Comprehensive Coverage:</b> Health insurance plans will be required to include both habilitative and rehabilitative speech therapy for the treatment of stuttering.<br><br>
+<b>• Elimination of Limitations:</b> Such coverage will not be subject to annual benefit limits, restrictions on the number of visits to speech-language pathologists, or limitations based on the underlying cause of stuttering.<br><br>
+<b>• Removal of Administrative Barriers:</b> The bill prohibits the application of utilization review or management requirements, such as prior authorization or medical necessity determinations, for these speech therapy services.<BR><br>
 <b>• Implementation Timeline:</b> These provisions will apply to health care plans delivered, issued for delivery, or renewed on and after January 1, 2026.<br>
 <br><br>
 <b>Rationale for the Bill:</b>
