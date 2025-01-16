@@ -6,7 +6,9 @@ __NOTOC__
 
 == House Bills ==
 
-[[HB1633|HB 1633 Health insurance; coverage for speech therapy as a treatment for stuttering.]]
+[[HB1633|HB 1633 Certified nurse midwives; licensed certified midwives; independent practice; organized medical staff.]]
+
+[[HB1635|HB 1633 Health insurance; coverage for speech therapy as a treatment for stuttering.]]
 
 [[HB1735|HB 1735 Voter registration; time period for closing registration records before certain elections.]]
 
