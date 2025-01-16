@@ -6,6 +6,10 @@ __NOTOC__
 
 == House Bills ==
 
+[[HB1598|HB 1598 Individual income tax; first-time homebuyer tax credit.]]
+
+[[HB1599|HB 1599 Certain end-of-course Standards of Learning assessments; elimination and replacement.]]
+
 [[HB1633|HB 1633 Health insurance; coverage for speech therapy as a treatment for stuttering.]]
 
 [[HB1635|HB 1635 Certified nurse midwives; licensed certified midwives; independent practice; organized medical staff.]]
