@@ -1,4 +1,4 @@
-= HB 1633 Health insurance; coverage for speech therapy as a treatment for stuttering. =
+= HB 2590 Virginia Student Training Employment Pipeline for U.S. Procurement (STEP UP) Grant Fund and Program established.=
 
 == Status ==
 {| class="wikitable" cellspacing="0" cellpadding="0" style="min-height: 20px;"
@@ -28,9 +28,9 @@
 | 2nd
 | 3rd
 |-
-| Labor and Commerce 
-| Sub #1
-| On Agenda (1/14/25)
+| Education 
+| K-12
+| [On Agenda (1/21/25)|https://virginiageneralassembly.gov/house/agendas/agendaItem.php?id=4766&ses=251#]
 |
 | 
 | 
