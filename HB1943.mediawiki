@@ -1,0 +1,84 @@
+= HB 1943 Virginia Fair Housing Law; unlawful discriminatory housing practices.=
+
+== Status ==
+{| class="wikitable" cellspacing="0" cellpadding="0" style="min-height: 20px;"
+|-
+| colspan="7" | House
+| colspan="7" | Senate
+| rowspan="3" | Conference
+| rowspan="3" | Governor
+|-
+| colspan="4" | Committee
+| colspan="3" | Floor
+| colspan="4" | Committee
+| colspan="3" | Floor
+|-
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+|-
+| [[General Laws|https://lis.virginia.gov/session-details/20251/committee-information/H11/committee-details]]
+| 
+| 
+|
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|}
+
+== Overview ==
+
+=== Summary as Introduced ===
+Virginia Fair Housing Law; unlawful discriminatory housing practices; income requirements and up-front charges. Expands the list of unlawful discriminatory housing practices to include (i) refusing to rent or negotiate for the rental of a dwelling because the income of an applicant renter does not meet a threshold determined by the landlord and (ii) requiring any charges or deposits from a renter prior to the commencement date of a rental agreement for any purpose other than monthly rent, a security deposit, and any other deposit meant to pay for access to a specific service or facility related to the rental of the dwelling.
+
+=== Patrons ===
+
+==== House Patrons ====
+*Joshua G. Cole (chief patron)
+
+==== Senate Patrons ====
+*None
+
+== Language ==
+
+The language of [https://lis.virginia.gov/bill-details/20251/HB1942 HB1942] can be viewed here.
+
+== Opening Statement ==
+
+=== House Subcommittee Statement ===
+
+=== House Committee Statement ===
+n/a
+
+=== Floor Statement ===
+n/a
+
+=== Senate Subcommittee Statement ===
+n/a
+
+=== Senate Committee Statement ===
+n/a
+
+== Support and Opposition ==
+
+== Additional information ==
