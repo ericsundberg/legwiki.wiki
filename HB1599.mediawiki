@@ -1,0 +1,84 @@
+= HB 1599 Certain end-of-course Standards of Learning assessments; elimination and replacement.=
+
+== Status ==
+{| class="wikitable" cellspacing="0" cellpadding="0" style="min-height: 20px;"
+|-
+| colspan="7" | House
+| colspan="7" | Senate
+| rowspan="3" | Conference
+| rowspan="3" | Governor
+|-
+| colspan="4" | Committee
+| colspan="3" | Floor
+| colspan="4" | Committee
+| colspan="3" | Floor
+|-
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+|-
+| [[Finance|https://lis.virginia.gov/session-details/20251/committee-information/H09/committee-details]]
+| [[K-12|https://lis.virginia.gov/session-details/20251/committee-information/H09001/committee-details]]
+| 
+|
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|}
+
+== Overview ==
+
+=== Summary as Introduced ===
+Certain end-of-course Standards of Learning assessments; elimination and replacement. Requires the Department of Education to eliminate the end-of-course Standards of Learning assessments for Chemistry and World History II. The bill requires the Board of Education to establish and make available to each local school board guidelines for the administration of a local alternative end-of-course assessment in each such course and each local school board to ensure that each student enrolled in either such course completes the relevant local alternative assessment. The bill clarifies that none of the foregoing provisions shall be construed to alter any high school graduation requirement established in relevant law or regulations.
+
+=== Patrons ===
+
+==== House Patrons ====
+*Joshua G. Cole (chief patron)
+
+==== Senate Patrons ====
+*None
+
+== Language ==
+
+The language of [https://lis.virginia.gov/bill-details/20251/HB1599 HB1599] can be viewed here.
+
+== Opening Statement ==
+
+=== House Subcommittee Statement ===
+
+=== House Committee Statement ===
+n/a
+
+=== Floor Statement ===
+n/a
+
+=== Senate Subcommittee Statement ===
+n/a
+
+=== Senate Committee Statement ===
+n/a
+
+== Support and Opposition ==
+
+== Additional information ==
