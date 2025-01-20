@@ -1,0 +1,97 @@
+= Item 176 #1h =
+
+== Status ==
+{| class="wikitable" cellspacing="0" cellpadding="0" style="min-height: 20px;"
+|-
+| colspan="7" | House
+| colspan="7" | Senate
+| rowspan="3" | Conference
+| rowspan="3" | Governor
+|-
+| colspan="4" | Committee
+| colspan="3" | Floor
+| colspan="4" | Committee
+| colspan="3" | Floor
+|-
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+|-
+| [[General|https://lis.virginia.gov/session-details/20251/committee-information/H11/committee-details]]
+| 
+| 
+|
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|}
+
+== Overview ==
+
+=== Summary as Introduced ===
+This amendment requests funding to support a Master's of Science in Nursing (MSN) with tracks for both Nursing Educators and Nurse Practitioners.
+
+Education: Higher Education
+University of Mary Washington	$740,000	$740,000	GF
+2.00	2.00	FTE
+
+=== Patrons ===
+
+==== House Patrons ====
+*Joshua G. Cole (chief patron)
+
+==== Senate Patrons ====
+*None
+
+== Language ==
+
+Page 251, line 12, strike "$104,389,010" and insert "$105,129,010".
+Page 251, line 12, strike "$104,389,010" and insert "$105,129,010".
+
+== Opening Statement ==
+
+Mr. Chairman I have Item 176 #1h
+
+This amendment proposes start up resources to address a critical healthcare workforce shortage in the great Fredericksburg region.
+
+With 3 hospital, 28 healthcare facilities and the opening this year of the largest VA hospital on the east coast, the region is in desperate need of a healthcare workforce, especially nurses. This was validated by a year-long study the University of Mary Washington undertook with a consultant that specializes in healthcare sciences.
+
+The amendment will fund start up resources for a Master's of Science in Nursing at the University of Mary Washington. This will be a 2-track program producing educators and nurse practitioners.
+
+=== House Subcommittee Statement ===
+
+=== House Committee Statement ===
+n/a
+
+=== Floor Statement ===
+n/a
+
+=== Senate Subcommittee Statement ===
+n/a
+
+=== Senate Committee Statement ===
+n/a
+
+== Support and Opposition ==
+
+== Additional information ==
