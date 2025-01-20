@@ -1,0 +1,84 @@
+= HB 1635 Certified nurse midwives; licensed certified midwives; independent practice; organized medical staff.=
+
+== Status ==
+{| class="wikitable" cellspacing="0" cellpadding="0" style="min-height: 20px;"
+|-
+| colspan="7" | House
+| colspan="7" | Senate
+| rowspan="3" | Conference
+| rowspan="3" | Governor
+|-
+| colspan="4" | Committee
+| colspan="3" | Floor
+| colspan="4" | Committee
+| colspan="3" | Floor
+|-
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+|-
+| [[General|https://lis.virginia.gov/session-details/20251/committee-information/H24/committee-details]]
+| [[Health Professions|https://lis.virginia.gov/session-details/20251/committee-information/H24002/committee-details]]
+| 
+|
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|}
+
+== Overview ==
+
+=== Summary as Introduced ===
+Certified nurse midwives; licensed certified midwives; independent practice; organized medical staff. Permits licensed certified midwives who have completed 1,000 hours of practice under a practice agreement to practice without a practice agreement upon receipt of an attestation from the licensed physician or midwife with whom they entered into a practice agreement. The bill also permits certified nurse midwives and licensed certified midwives to enter into practice agreements with certified nurse midwives or licensed certified midwives who are authorized to practice independently. The bill directs the Department of Health to amend its regulations to clarify that an organized medical staff may include other practitioners, including independent practice midwives, in addition to physicians and dentists.
+
+=== Patrons ===
+
+==== House Patrons ====
+*Joshua G. Cole (chief patron)
+
+==== Senate Patrons ====
+*None
+
+== Language ==
+
+The language of [https://lis.virginia.gov/bill-details/20251/HB1635 HB1635] can be viewed here.
+
+== Opening Statement ==
+
+=== House Subcommittee Statement ===
+
+=== House Committee Statement ===
+n/a
+
+=== Floor Statement ===
+n/a
+
+=== Senate Subcommittee Statement ===
+n/a
+
+=== Senate Committee Statement ===
+n/a
+
+== Support and Opposition ==
+
+== Additional information ==
