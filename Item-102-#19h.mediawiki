@@ -1,0 +1,95 @@
+= Item 102 #19h =
+
+== Status ==
+{| class="wikitable" cellspacing="0" cellpadding="0" style="min-height: 20px;"
+|-
+| colspan="7" | House
+| colspan="7" | Senate
+| rowspan="3" | Conference
+| rowspan="3" | Governor
+|-
+| colspan="4" | Committee
+| colspan="3" | Floor
+| colspan="4" | Committee
+| colspan="3" | Floor
+|-
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+|-
+| [[General|https://lis.virginia.gov/session-details/20251/committee-information/H11/committee-details]]
+| 
+| 
+|
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|}
+
+== Overview ==
+
+=== Summary as Introduced ===
+This amendment directs $25,000 to the City of Fredericksburg to support Central Virginia Housing Coalition's Housing Counseling Program, which helps low-income families in Planning District 16 access funding for security deposits when applying to rent an apartment.
+
+Department of Housing and Community Development	$0	$25,000	GF
+
+=== Patrons ===
+
+==== House Patrons ====
+*Joshua G. Cole (chief patron)
+
+==== Senate Patrons ====
+*None
+
+== Language ==
+
+Page 108, line 24, strike "$310,725,885" and insert "$310,750,885".
+
+Page 111, after line 47, insert:
+
+"R. Out of this appropriation, $25,000 the second year from the general fund is provided to the City of Fredericksburg to support Central Virginia Housing Coalition's Housing Counseling Program."
+== Opening Statement ==
+
+Mr. Chairman, I have Item 102 #19h.
+
+This amendment provides $25,000 from the general fund in fiscal year 2026 to support the Central Virginia Housing Coalition's Housing Counseling Program in the City of Fredericksburg.
+
+Amid a housing crisis, this program is crucial for helping low-income families in Planning District 16 secure stable housing by addressing financial barriers like security deposits. This funding directly supports efforts to mitigate the ongoing crisis and ensure vulnerable families can access safe and affordable housing.
+
+=== House Subcommittee Statement ===
+
+=== House Committee Statement ===
+n/a
+
+=== Floor Statement ===
+n/a
+
+=== Senate Subcommittee Statement ===
+n/a
+
+=== Senate Committee Statement ===
+n/a
+
+== Support and Opposition ==
+
+== Additional information ==
