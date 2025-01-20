@@ -49,7 +49,7 @@
 == Overview ==
 
 === Summary as Introduced ===
-Virginia Student Training Employment Pipeline for U.S. Procurement (STEP UP) Grant Fund and Program established. Directs the Department of Education to establish the Virginia Student Training Employment Pipeline for U.S. Procurement (STEP UP) Grant Fund and Program for the purpose of awarding grants on a competitive basis to any student enrolled in the eleventh or twelfth grade at a public high school in the Commonwealth or enrolled at a comprehensive community college or historically black college or university in the Commonwealth who enters into an agreement with an entity located in the relevant local school division or region that has a procurement contract with the federal government whereby such entity agrees to provide assistance to the student to obtain, prior to graduation, any federal security clearance at the public trust or national security level and any other education, training, or credential that is necessary for the student to be prepared for employment with such entity upon graduation in exchange for a commitment from the student to accept and remain in such an employment position for an agreed-upon period of time after graduation. The bill requires the Department, in awarding grants pursuant to the Program, to give priority to students from middle-income or low-income families.
+Individual income tax; first-time homebuyer tax credit. Creates a one-time, nonrefundable individual income tax credit in taxable years 2025 through 2029 for up to $10,000 in first-time homebuyer expenses, defined in the bill, incurred by a first-time homebuyer, also defined in the bill, for the purchase of direct ownership in residential real property in an amount equal to the purchase price value of such property detailed on the standard purchase agreement. The bill generally requires that any credits be repaid in the event that the residential real property for which first-time homebuyer expenses were incurred and such credit was claimed is sold within three years from the purchase date of such property.
 
 === Patrons ===
 
@@ -61,21 +61,11 @@ Virginia Student Training Employment Pipeline for U.S. Procurement (STEP UP) Gra
 
 == Language ==
 
-The language of [https://lis.virginia.gov/bill-details/20251/HB2590/text/HB2590 HB2590] can be viewed here.
+The language of [https://lis.virginia.gov/bill-details/20251/HB1598 HB1598] can be viewed here.
 
 == Opening Statement ==
 
 === House Subcommittee Statement ===
-
-Good afternoon, Madam Chair and esteemed committee members.
-
-Before you is House Bill 2590, titled the "Virginia Student Training Employment Pipeline for U.S. Procurement (STEP UP) Grant Fund and Program." This legislation aims to create a grant program designed to prepare Virginia students for employment opportunities in the U.S. procurement sectors.
-
-The STEP UP program seeks to bridge the gap between educational institutions and the procurement industry by providing targeted training and resources to students. In pursuing this goal, it aims to enhance the employability of our graduates and strengthen Virginia's workforce in this vital area.
-
-The proposal to allow high school students to graduate with a secret or top-secret clearance addresses several critical issues. Virginia is home to over 18,000 government contractors, many of which are located in our rural areas. This legislation aims to provide students with an alternative pathway to employment, especially for those who may not be ready for college. By graduating with a top-secret clearance, these students can enter the workforce immediately with starting salaries ranging from $60,000 to $80,000, enabling them to remain in their local communities while focusing on maintaining their clearances. Furthermore, this pathway ensures they have the option to pursue higher education later on, as many government contractors already offer continuing education programs to cover such expenses. The National Geospatial-Intelligence Agency (NGA) in Springfield is already running a program of this nature, and we hope to expand it to assist more of our students.
-
-The bill proposes establishing a dedicated fund to support these initiatives, ensuring sustainable financial backing for the program's goals. An amendment to the budget has been proposed to allocate $25,000 in the second year from the general fund to support the STEP UP Grant Program, as outlined in House Bill 2590.
 
 === House Committee Statement ===
 n/a
