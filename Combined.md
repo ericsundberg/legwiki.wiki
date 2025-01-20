@@ -6,4 +6,19 @@ With 3 hospital, 28 healthcare facilities and the opening this year of the large
 
 The amendment will fund start up resources for a Master's of Science in Nursing at the University of Mary Washington. This will be a 2-track program producing educators and nurse practitioners.
 
+-------
+
+
+Mr. Chairman, I have Item 86 #4h.
+
+This amendment provides $25,000 from the general fund in fiscal year 2026 to support the Rappahannock Education Farm in Stafford County.
+
+The Rappahannock Education Farm is a critical resource for agricultural education and food security in the region. Through partnerships with local schools, community organizations, and volunteers, the farm educates residents on sustainable farming practices while producing thousands of pounds of fresh produce annually for food-insecure families.
+
+This funding will ensure the farm can continue its mission, expand its programs, and address growing community needs.
+
+
+------
+
+
 
