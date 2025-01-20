@@ -1,0 +1,84 @@
+= HB 1733 Children; petitions for relief of care & custody, investigation by local dept. of social services.=
+
+== Status ==
+{| class="wikitable" cellspacing="0" cellpadding="0" style="min-height: 20px;"
+|-
+| colspan="7" | House
+| colspan="7" | Senate
+| rowspan="3" | Conference
+| rowspan="3" | Governor
+|-
+| colspan="4" | Committee
+| colspan="3" | Floor
+| colspan="4" | Committee
+| colspan="3" | Floor
+|-
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+|-
+| [[Labor and Commerce|https://lis.virginia.gov/session-details/20251/committee-information/H14/committee-details]]
+| [[Subcommittee #1|https://lis.virginia.gov/session-details/20251/committee-information/H14001/committee-details]]
+| 
+|
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|}
+
+== Overview ==
+
+=== Summary as Introduced ===
+Financial institutions; regulation of money transmitters; penalty. Replaces existing state law regulating money transmitters with comprehensive provisions aimed at standardizing the regulation of money transmitters across the 50 states. The bill includes provisions for the licensure of money transmitters, supervision and implementation by the State Corporation Commission, acquisition of control of a licensee, mandatory disclosures, reporting and records requirements, authorized delegates, mandatory disclosures, prudential standards, and enforcement. The bill has a delayed effective date of January 1, 2026.
+
+=== Patrons ===
+
+==== House Patrons ====
+*Joshua G. Cole (chief patron)
+
+==== Senate Patrons ====
+*None
+
+== Language ==
+
+The language of [https://lis.virginia.gov/bill-details/20251/HB1733 HB1733] can be viewed here.
+
+== Opening Statement ==
+
+=== House Subcommittee Statement ===
+
+=== House Committee Statement ===
+n/a
+
+=== Floor Statement ===
+n/a
+
+=== Senate Subcommittee Statement ===
+n/a
+
+=== Senate Committee Statement ===
+n/a
+
+== Support and Opposition ==
+
+== Additional information ==
