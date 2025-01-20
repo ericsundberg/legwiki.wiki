@@ -1,0 +1,98 @@
+= Item 86 #4h =
+
+== Status ==
+{| class="wikitable" cellspacing="0" cellpadding="0" style="min-height: 20px;"
+|-
+| colspan="7" | House
+| colspan="7" | Senate
+| rowspan="3" | Conference
+| rowspan="3" | Governor
+|-
+| colspan="4" | Committee
+| colspan="3" | Floor
+| colspan="4" | Committee
+| colspan="3" | Floor
+|-
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+| Referred to Committee
+| Referred to Subcommittee
+| Subcommittee
+| Committee
+| 1st
+| 2nd
+| 3rd
+|-
+| [[General|https://lis.virginia.gov/session-details/20251/committee-information/H11/committee-details]]
+| 
+| 
+|
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|}
+
+== Overview ==
+
+=== Summary as Introduced ===
+This amendment provides $25,000 from the general fund in fiscal year 2026 to support the Rappahannock Education Farm in Stafford County.
+
+Department of Agriculture and Consumer Services	$0	$25,000	GF
+
+=== Patrons ===
+
+==== House Patrons ====
+*Joshua G. Cole (chief patron)
+
+==== Senate Patrons ====
+*None
+
+== Language ==
+
+Page 94, line 35, strike "$27,685,267" and insert "$27,710,267".
+
+Page 96, after line 24, insert:
+
+"M. Out of the amounts in this item, $25,000 the second year from the general fund is provided to the County of Stafford to support the Rappahannock Education Farm."
+
+== Opening Statement ==
+
+Mr. Chairman, I have Item 86 #4h.
+
+This amendment provides $25,000 from the general fund in fiscal year 2026 to support the Rappahannock Education Farm in Stafford County.
+
+The Rappahannock Education Farm is a critical resource for agricultural education and food security in the region. Through partnerships with local schools, community organizations, and volunteers, the farm educates residents on sustainable farming practices while producing thousands of pounds of fresh produce annually for food-insecure families.
+
+This funding will ensure the farm can continue its mission, expand its programs, and address growing community needs.
+
+=== House Subcommittee Statement ===
+
+=== House Committee Statement ===
+n/a
+
+=== Floor Statement ===
+n/a
+
+=== Senate Subcommittee Statement ===
+n/a
+
+=== Senate Committee Statement ===
+n/a
+
+== Support and Opposition ==
+
+== Additional information ==
