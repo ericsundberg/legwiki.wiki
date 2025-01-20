@@ -21,4 +21,8 @@ This funding will ensure the farm can continue its mission, expand its programs,
 ------
 
 
+Mr. Chairman, I have Item 102 #19h.
 
+This amendment provides $25,000 from the general fund in fiscal year 2026 to support the Central Virginia Housing Coalition's Housing Counseling Program in the City of Fredericksburg.
+
+Amid a housing crisis, this program is crucial for helping low-income families in Planning District 16 secure stable housing by addressing financial barriers like security deposits. This funding directly supports efforts to mitigate the ongoing crisis and ensure vulnerable families can access safe and affordable housing.
