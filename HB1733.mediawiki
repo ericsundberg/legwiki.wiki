@@ -69,6 +69,26 @@ The language of [https://lis.virginia.gov/bill-details/20251/HB1733 HB1733] can 
 
 === House Subcommittee Statement ===
 
+I have House Bill 1733, which is a bill to improve the relief of custody process in Virginia. This bill came out of a Commission on Youth study. In conducting the study, the Commission held four regional roundtables and an Advisory group meeting of stakeholders. Judges, legislators, members of the executive branch, and representatives from local social services, mental health and school professionals vetted recommendations made by the Commission. This bill makes amendments to Code §16.1-277.02 to ensure better support for families and higher standards in court proceedings.
+
+Relief of custody is a legal option when parents or caregivers face challenges so profound that they petition the court to relinquish custody of a child, and in most cases, this puts the child in the foster care system. It is a process of last resort, often arising in families dealing with unforeseen complexities, like grandparents overwhelmed by caregiving or adoptive families unprepared for medical or behavioral challenges. The Commission on Youth’s study showed that relief of custody petitions are growing at an increasing rate in some regions of Virginia.
+
+HB 1733 improves the court process and the way the petitioning family receives assistance in three specific ways:
+
+1.     The bill standardizes investigations found in lines 18 – 19. Local Departments of Social Services will now provide a written report for each petition, ensuring consistency and thoroughness in investigations. This written report will be provided and used by judges when hearing these petitions. In order to ensure that all localities are able to comply with this recommendation, this bill includes an enactment clause for the Department of Social Services to work with localities in creating a template for the written report. 
+
+ 
+
+2.     This bill states and clarifies in lines 15 - 22 that families petitioning for relief of custody will get access to an evaluation for the need for services for their children. Families will be referred to the Family Assessment and Planning Team (FAPT), where the FAPT will determine eligibility for Children's Services Act (CSA), make service recommendations to families, and hopefully keep the child out of foster care.
+
+ 
+
+3.     This bill increases the court’s standard of proof when hearing the petition in lines 48-49. Courts will apply a "clear and convincing evidence" standard—a more rigorous threshold—for granting custody relief, ensuring these decisions are made with the utmost care. 14 judges participated in this study as part of the work groups and Advisory Group. The judges on this study’s advisory group felt that the higher standard is warranted and that it would be rare that a review for permanent relief of custody would find different than the initial grant for temporary relief of custody. Judges stated that the standard of proof should be higher at the beginning of the process.
+
+Finally, the bill in the 3rd enactment clause directs the Office of the Children’s Ombudsman to establish a work group to work with judges and other stakeholders on evaluating “good cause shown” in relief of custody cases.
+
+These changes are informed by a comprehensive study and local and state agency perspective input. I have Commission on Youth staff here today to answer any questions you may have. 
+
 === House Committee Statement ===
 n/a
 
