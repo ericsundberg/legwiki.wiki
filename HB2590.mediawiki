@@ -84,7 +84,46 @@ The proposal to allow high school students to graduate with a secret or top-secr
 The bill proposes establishing a dedicated fund to support these initiatives, ensuring sustainable financial backing for the program's goals. An amendment to the budget has been proposed to allocate $25,000 in the second year from the general fund to support the STEP UP Grant Program, as outlined in House Bill 2590.
 
 === House Committee Statement ===
-n/a
+Appropriations:
+
+Good afternoon, Madam Chair and esteemed committee members.
+
+Before you is House Bill 2590, titled the "Virginia Student Training Employment Pipeline for U.S. Procurement (STEP UP) Program." This legislation aims to establish a program designed to prepare Virginia students for employment opportunities in the U.S. procurement sectors.
+
+The STEP UP program seeks to bridge the gap between educational institutions and the procurement industry by providing targeted training and resources to students. In pursuing this goal, it aims to enhance the employability of our graduates and strengthen Virginia's workforce in this vital area.
+
+The proposal to allow high school students to graduate with a secret or top-secret clearance addresses several critical issues. Virginia is home to over 18,000 government contractors, many of which are located in our rural areas. This legislation provides students with an alternative pathway to employment, especially for those who may not be ready for college. By graduating with a top-secret clearance, these students can enter the workforce immediately with starting salaries ranging from $60,000 to $80,000, enabling them to remain in their local communities while focusing on maintaining their clearances. Furthermore, this pathway ensures they have the option to pursue higher education later on, as many government contractors already offer continuing education programs to cover such expenses. The National Geospatial-Intelligence Agency (NGA) in Springfield is already running a program of this nature, and we hope to expand it to assist more of our students.
+
+This bill emphasizes collaboration between educational institutions and federal contractors to provide students with the necessary clearances, education, and training to transition seamlessly into employment opportunities upon graduation. By fostering these connections, we can address workforce shortages, create stable career pathways for our students, and bolster the economic health of communities across the Commonwealth.
+
+I ask for your support in advancing this important initiative, which will provide Virginia's students with the tools they need to succeed while meeting the workforce demands of one of the nation’s most critical industries.
+
+Thank you, and I am happy to answer any questions.
+
+
+Substitute:
+
+A BILL to amend the Code of Virginia by adding a section numbered 22.1-204.3, relating to Virginia6
+Student Training Employment Pipeline for U.S. Procurement (STEP UP) Program established.
+Be it enacted by the General Assembly of Virginia:
+1. That the Code of Virginia is amended by adding a section numbered 22.1-204.3 as follows:
+§ 22.1-204.3. Virginia Student Training Employment Pipeline for U.S. Procurement (STEP
+UP) Program established.
+The Department, in collaboration with the State Council of Higher Education for Virginia, shall
+establish and administer the Virginia Student Training Employment Pipeline for U.S. Procurement (STEP
+UP) Program (the Program) for the purpose of facilitating opportunities for any student enrolled in the
+eleventh or twelfth grade at a public high school in the Commonwealth or enrolled at a comprehensive
+community college or historically black college or university in the Commonwealth to enter into an
+agreement with an entity located in the relevant local school division or region that has a procurement
+contract with the federal government whereby such entity agrees to provide assistance to the student to
+obtain, prior to graduation, any federal security clearance at the public trust or national security level and
+any other education, training, or credential that is necessary for the student to be prepared for employment
+with such entity upon graduation in exchange for a commitment from the student to accept and remain in
+such an employment position for an agreed-upon period of time after graduation. The Department, in
+consultation with the Virginia Community College System and the State Council of Higher Education for
+Virginia, shall establish such rules, policies, processes, and procedures as it deems necessary for the proper
+administration of the Program, including those relating to the facilitation of participation in the Program25
+by qualifying students and entities.
 
 === Floor Statement ===
 n/a
