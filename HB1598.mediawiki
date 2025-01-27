@@ -29,8 +29,8 @@
 | 3rd
 |-
 | [[Finance|https://lis.virginia.gov/session-details/20251/committee-information/H10/committee-details]]
-| [[Subcommittee #3|https://virginiageneralassembly.gov/house/agendas/agendaItem.php?id=4852&ses=251]]
-| 
+| [[Subcommittee #3|https://virginiageneralassembly.gov/house/agendas/agendaDates.php?id=H10003&ses=251]]
+| [[On agenda 1/27|https://virginiageneralassembly.gov/house/agendas/agendaItem.php?id=4852&ses=251]]
 |
 | 
 | 
