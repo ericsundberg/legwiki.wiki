@@ -67,6 +67,36 @@ The language of [https://lis.virginia.gov/bill-details/20251/HB1942 HB1942] can 
 
 === House Subcommittee Statement ===
 
+Madame Chair, I have a substitute for HB1942 (substitute adopted).
+
+Madame Chair, members of the Subcommittee, HB1942 is a really big bill, but it has a very simple purpose.
+
+HB1942 seeks to modernize Virginia's money transmission regulatory framework. The bill is the result of work that has taken place in the off session between industry and the State Corporation Commission after similar legislation I introduced in the 2024 Session was carried over so that work could take place.
+
+Money transmitters are financial service companies that receive, hold, and or send money for customers. Examples are entities like PayPal and Western Union.
+
+The problem we are trying to address is that over the last decade or so these companies have increased in size handling nearly $6 trillion in payments for U.S. customers.
+
+Historically, money transmitters transferred money across borders or issues money orders. But in today's modern economy, industry has expanded with advances in fintech and the need for global payments.
+
+With this growth, it became apparent that a patchwork of regulatory frameworks in each state was leaving the industry with a great need for consistency and harmonization across the non-bank industry.
+
+With this growth, it became apparent that a patchwork of regulatory frameworks in each state was leaving the industry with a great need for consistency and harmonization across the non-bank industry.
+
+So in order to address this issue the Conference of State Bank Supervisors (CSBS) developed a model act that will provide a clear set of standards for the industry.
+
+To date, 27 states have enacted the entire or significant parts of the model bill.
+
+So, HB1942 has the framework of the model bill and incorporates a number of suggestions from the State Corporation Commission. The bill will update definitions, licensing requirements; provides the SCC with auditing and reporting authority; and provides parameters for enforcement to suspend or revoke a license with civil and criminal penalties.
+
+The bill also includes suggested language from the payroll processing industry, who supports the legislation.
+
+Finally, the bill includes a delayed effective date of July 1, 2026 at the request of the SCC in order to provide a long runway for implementation and an intervening session for any clean up items that might be needed, as is typically the case for a large regulatory update.
+
+Adoption of HB1942 will create safe, trustworthy and clear standards for companies and regulators and bring Virginia in line with a number of other states in our region that have adopted similar legislation.
+
+Madame Chair, I know there are some folks here to support the bill and representatives on-line from the Conference of State Bank Supervisors that can answer any technical questions the Subcommittee may have.
+
 === House Committee Statement ===
 n/a
 
