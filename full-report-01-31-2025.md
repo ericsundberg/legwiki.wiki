@@ -9,3 +9,7 @@
 [HJ492](https://lis.virginia.gov/static/bill-details/20251/HJ492)	
 
     Subcommittee recommends laying on the table (5-Y 3-N)
+
+[HJ501](https://lis.virginia.gov/static/bill-details/20251/HJ501)	
+
+    Passed by for the day
