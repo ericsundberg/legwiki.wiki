@@ -107,7 +107,129 @@ n/a
 n/a
 
 === Senate Committee Statement ===
-n/a
+
+Mr. Chairman, I have a Substitute for HB 1942 (Substitute Adopted)
+Mr. Chahman, the Substitute before you I know is a lot, but is has a simple
+purpose.
+
+HB 1942 will modernize Virginia's money transmission regulatory framework. The
+bill is the result of a year long process that has taken place in the off session
+between industry stakeholders and the State Corporation Commission after similar
+legislation I introduced in 2024 was carried over.
+
+Money transmitters are financial service companies that receive, hold, and or send
+money for customers. Examples include entities like Western Union and PayPal.
+Historically, money transmitters transferred money across borders or issued money
+orders. But in today's modem economy, industry has expanded with advances in
+fintech and the need for global payments.
+
+With this growth, it became apparent that a patchwork of regulatory frameworks in
+each state was leaving the industry with the need for consistency.
+
+In order to address the issue, the Conference of State Bank Supervisors (CSBS)
+developed a model bill that provides clear standards for the industry.
+
+To date, 27 states have adopted the entire model or significant parts of the model
+bill.
+
+The Substitute that you adopted has the framework of the model bill and
+incorporates a number of suggested edits from the SCC to implement it "The
+Virginia Way".
+
+The bill will update definitions, licensing requirements; provides the SCC with
+auditing and reporting authority; and provides parameters for enforcement
+Finally, the Substitute includes a delayed effective date of July 1, 2026 at the
+request of the SCC in order to provide a long runway for implementation and an
+intervening session for any clean up items that might be needed, as typically is the
+case when the General Assembly does a large regulatory update.
+
+Adoption of HB 1942 will create safe, trustworthy and clear standards for
+companies and regulators and bring Virginia in line with a number of other states
+in our region that have adopted similar legislation.
+
+I know there are folks here to support the bill and a representative from the
+Conference of State Bank Supervisors is on-line if you have any technical
+questions.
+
+== Questions ==
+
+=== Payroll Processing Issue ===
+
+• If this comes up, I would suggest the following:
+
+• Small and independent payroll processors have asked for an exemption in the bill,
+which is included in the Substitute and the bill I introduced in the House.
+
+• At the end of last week, I was approached by a large payroll processor who
+believes they should be included in the regulatory framework and that the
+exemption for payroll processors should be removed.
+
+• With the delayed effective date of July 1, 2026 I think that is an issue and
+conversation that the payroll processing industry can have in the off session and
+come back with a solution next session.
+
+• Also, it is my understanding that payroll processors are not currently regulated by
+the SCC. Having the exemption in the Substitute before you keeps the status quo
+when it comes to regulating payroll processors.
+
+• I would not want an amendment added to the bill that removes the exemption and
+would consider that an unfriendly amendment.
+
+=== FAQs ===
+
+HB1942 seeks to modernize Virginia's money transmission regulatory framework.
+The bill is the result of work that has taken place in the off session between
+industry and the State Corporation Commission after similar legislation I
+introduced in the 2024 Session was carried over so that work could take place.
+
+What are Money Transmitters?
+Money transmitters are financial service companies that receive, hold, and or send
+money for customers. Examples are entities like PayPal and Western Union.
+
+Why is this bill necessary?
+The problem we are trying to address is that over the last decade or so money
+transmitters have increased in size handling nearly $6 trillion in payments for U.S.
+customers.
+
+Historically, money transmitters transferred money across borders or issued money
+orders. But in in today's modern economy, industry has expanded with advances
+in fintech and the need for global payments.
+
+With this growth, it became apparent that a patchwork of regulatory frameworks in
+each state was leaving the industry with a great need for consistency and
+harmonization across the non-bank industry.
+
+Have other states adopted similar legislation?
+The Conference of State Bank Supervisors (CSBS) developed a model act that will
+provide a clear set of standards for the industry.
+
+To date, 27 states have enacted the entire or significant parts of the model bill.
+
+What is the Conference of State Bank Supervisors?
+The Conference of State Bank Supervisors (CSBS) is the national organization of
+financial regulators from all 50 states. Commissioner Jope Face from our SCC is
+Virginia's representative on the CSBS.
+
+Are there consumer protections in the bill?
+Yes. The bill sets out clear standards and definitions and customer protections.
+Additionally, the bill increases the safety of consumer funds and guarantees
+adequate capitalization of licensees.
+
+What exactly does this bill do?
+HB1942 has the framework of the model bill and incorporates a number of
+suggestions from the State Corporation Commission.
+
+The bill will update definitions, licensing requirements; provides the SCC with
+auditing and reporting authority; and provides parameters for enforcement to
+suspend or revoke a license for non-compliance.
+
+Why does the bill have a delayed effective date?
+The bill includes a delayed effective date at the request of the SCC in order to
+provide a long runway for implementation.
+
+Adoption of HB1942 will create safe, trustworthy and clear standards/or
+companies and regulators and bring Virginia in line with a number of other states
+in our region that have adopted similar legislation.
 
 == Support and Opposition ==
 
