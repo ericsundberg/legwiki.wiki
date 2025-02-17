@@ -108,48 +108,19 @@ n/a
 
 === Senate Committee Statement ===
 
-Mr. Chairman, I have a Substitute for HB 1942 (Substitute Adopted)
-Mr. Chahman, the Substitute before you I know is a lot, but is has a simple
-purpose.
+Mr. Chairman, I have a Substitute for HB 1942 (Substitute Adopted).
 
-HB 1942 will modernize Virginia's money transmission regulatory framework. The
-bill is the result of a year long process that has taken place in the off session
-between industry stakeholders and the State Corporation Commission after similar
-legislation I introduced in 2024 was carried over.
+HB 1942 modernizes Virginia’s money transmission regulations. This bill follows a yearlong collaboration between industry stakeholders and the State Corporation Commission (SCC) after similar legislation I introduced in 2024 was carried over.
 
-Money transmitters are financial service companies that receive, hold, and or send
-money for customers. Examples include entities like Western Union and PayPal.
-Historically, money transmitters transferred money across borders or issued money
-orders. But in today's modem economy, industry has expanded with advances in
-fintech and the need for global payments.
+Money transmitters—companies like Western Union and PayPal—send, hold, and transfer money for customers. Once limited to money orders and cross-border transfers, the industry has expanded with fintech and global payments.
 
-With this growth, it became apparent that a patchwork of regulatory frameworks in
-each state was leaving the industry with the need for consistency.
+Different state regulations created a patchwork, leading to the need for consistency. The Conference of State Bank Supervisors (CSBS) developed a model bill to standardize rules. So far, 27 states have adopted all or most of it.
 
-In order to address the issue, the Conference of State Bank Supervisors (CSBS)
-developed a model bill that provides clear standards for the industry.
+The Substitute follows that framework while incorporating SCC edits to fit Virginia’s needs. It updates definitions, licensing, auditing, reporting, and enforcement rules. At SCC’s request, the bill takes effect July 1, 2026, allowing time for implementation and adjustments.
 
-To date, 27 states have adopted the entire model or significant parts of the model
-bill.
+Adopting HB 1942 ensures clear, safe, and consistent standards for businesses and regulators. Virginia will align with regional states that have already modernized.
 
-The Substitute that you adopted has the framework of the model bill and
-incorporates a number of suggested edits from the SCC to implement it "The
-Virginia Way".
-
-The bill will update definitions, licensing requirements; provides the SCC with
-auditing and reporting authority; and provides parameters for enforcement
-Finally, the Substitute includes a delayed effective date of July 1, 2026 at the
-request of the SCC in order to provide a long runway for implementation and an
-intervening session for any clean up items that might be needed, as typically is the
-case when the General Assembly does a large regulatory update.
-
-Adoption of HB 1942 will create safe, trustworthy and clear standards for
-companies and regulators and bring Virginia in line with a number of other states
-in our region that have adopted similar legislation.
-
-I know there are folks here to support the bill and a representative from the
-Conference of State Bank Supervisors is on-line if you have any technical
-questions.
+Supporters are here, and a Conference of State Bank Supervisors (CSBS) representative is online for technical questions.
 
 == Questions ==
 
