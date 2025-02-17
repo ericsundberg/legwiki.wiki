@@ -182,11 +182,11 @@ The bill is the result of work that has taken place in the off session between
 industry and the State Corporation Commission after similar legislation I
 introduced in the 2024 Session was carried over so that work could take place.
 
-What are Money Transmitters?
+==== What are Money Transmitters? ====
 Money transmitters are financial service companies that receive, hold, and or send
 money for customers. Examples are entities like PayPal and Western Union.
 
-Why is this bill necessary?
+==== Why is this bill necessary? ====
 The problem we are trying to address is that over the last decade or so money
 transmitters have increased in size handling nearly $6 trillion in payments for U.S.
 customers.
@@ -199,23 +199,23 @@ With this growth, it became apparent that a patchwork of regulatory frameworks i
 each state was leaving the industry with a great need for consistency and
 harmonization across the non-bank industry.
 
-Have other states adopted similar legislation?
+==== Have other states adopted similar legislation? ====
 The Conference of State Bank Supervisors (CSBS) developed a model act that will
 provide a clear set of standards for the industry.
 
 To date, 27 states have enacted the entire or significant parts of the model bill.
 
-What is the Conference of State Bank Supervisors?
+==== What is the Conference of State Bank Supervisors? ====
 The Conference of State Bank Supervisors (CSBS) is the national organization of
 financial regulators from all 50 states. Commissioner Jope Face from our SCC is
 Virginia's representative on the CSBS.
 
-Are there consumer protections in the bill?
+==== Are there consumer protections in the bill? ====
 Yes. The bill sets out clear standards and definitions and customer protections.
 Additionally, the bill increases the safety of consumer funds and guarantees
 adequate capitalization of licensees.
 
-What exactly does this bill do?
+==== What exactly does this bill do? ====
 HB1942 has the framework of the model bill and incorporates a number of
 suggestions from the State Corporation Commission.
 
@@ -223,7 +223,7 @@ The bill will update definitions, licensing requirements; provides the SCC with
 auditing and reporting authority; and provides parameters for enforcement to
 suspend or revoke a license for non-compliance.
 
-Why does the bill have a delayed effective date?
+==== Why does the bill have a delayed effective date? ====
 The bill includes a delayed effective date at the request of the SCC in order to
 provide a long runway for implementation.
 
