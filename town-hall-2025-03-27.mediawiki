@@ -10,50 +10,50 @@ Fredericksburg, Stafford, Spotsylvania==
 
 ==✅ Bills Signed into Law==
 🧾 HB 1611 – State Hiring Reform
-• No degree required unless essential
-• Experience-based hiring
+* No degree required unless essential
+* Experience-based hiring
 
 👶 HB 1635 – Midwife Practice Expansion
-• Independent practice after 1,000 supervised hours
-• Midwives recognized in medical staff
+* Independent practice after 1,000 supervised hours
+* Midwives recognized in medical staff
 
 👨‍👩‍👧 HB 1733 – Custody Relief Investigations
-• Social services must investigate custody relief cases
-• New workgroup to review custody rules
+* Social services must investigate custody relief cases
+* New workgroup to review custody rules
 
 🗳️ HB 1735 – Voter Registration Access
-• Registration cutoff reduced: 21 days → 10 days
+* Registration cutoff reduced: 21 days → 10 days
 
 💸 HB 1942 – Money Transmitter Oversight
-• Stronger licensing & regulation
-• Aligns with national standards
+* Stronger licensing & regulation
+* Aligns with national standards
 
 💰 HB 2165 – Campaign Finance Reform
-• Bans personal use of campaign funds
-• Adds penalties for violations
+* Bans personal use of campaign funds
+* Adds penalties for violations
 
 🎓 HB 2590 – VA STEP Grant Program
-• Career + security clearance training for students
-• Targets gov’t contracting jobs
+* Career + security clearance training for students
+* Targets gov’t contracting jobs
 
 ⚠️ Bills Not Signed Into Law
 🧾 HB 1610 – Debt Collection Reform
 ❌ Vetoed by Governor
-• Would have capped state debt collections at 7 years
+* Would have capped state debt collections at 7 years
 
 🪖 HB 2520 – Military Assault Prevention
 🔁 Replaced with a study by Governor (this is an insult to sexual assault survivors; we are disgusted!)
 
 💵 Budget Wins (With a Caveat)
 Secured Funding:
-• $740K/year for UMW nursing workforce development
-• $20M for skilled nursing beds at Southeastern VA Training Center
-• STEP UP program (HB 2590) training expansion
-• Local Composite Index (LCI) formula fix for fairer school funding
-• Campus police support via SCHEV
+* $740K/year for UMW nursing workforce development
+* $20M for skilled nursing beds at Southeastern VA Training Center
+* STEP UP program (HB 2590) training expansion
+* Local Composite Index (LCI) formula fix for fairer school funding
+* Campus police support via SCHEV
 
 ==❌ Removed by Governor:==
-• $15M grant for first-time homebuyers
+* $15M grant for first-time homebuyers
 
 Why it failed: Senate Finance blocked the bill (HB 1598), citing anti-tax-credit sentiment
 
@@ -63,24 +63,24 @@ Next steps: We will fight to restore this funding. Homeownership for working fam
 
 ==❌ Good Bills That Died==
 🏠 HB 1598 – First-Time Homebuyer Grant
-• Up to $10K for new buyers
-• Killed in Senate Finance despite broad support
-• Governor later cut it from budget
+* Up to $10K for new buyers
+* Killed in Senate Finance despite broad support
+* Governor later cut our back-up it from budget
 
 🚗 HB 2602 – Homelessness Protection
-• Blocked criminalizing sleeping in parked cars
-• Stalled in committee
+* Blocked criminalizing sleeping in parked cars
+* Killed in committee
 
 🧑‍💼 HR 613 – Oppose Fed Workforce Cuts
-• Defended Virginia’s federal workforce
-• Left in committee
+* Defended Virginia’s federal workforce
+* Left in committee
 
 ==🏅 Community Resolutions==
-• HR 467 – Fredericksburg Comic Con
-• HR 488 – Riverside Center for Performing Arts
-• HR 814 – Friends of the Rappahannock
-• HR 581 – Stafford Co. Black History Tour
-• HR 2520 – Honoring VA Military Forces
+* HR 467 – Fredericksburg Comic Con
+* HR 488 – Riverside Center for Performing Arts
+* HR 814 – Friends of the Rappahannock
+* HR 581 – Stafford Co. Black History Tour
+* HR 2520 – Honoring VA Military Forces
 
 
 == Federal Issues ==
