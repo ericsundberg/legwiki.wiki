@@ -3,10 +3,10 @@
 Fredericksburg, Stafford, Spotsylvania==
 
 ==Focused on:==
-✔️ Housing
-✔️ Workforce Development
-✔️ Education
-✔️ Campaign Finance
+* ✔️ Housing
+* ✔️ Workforce Development
+* ✔️ Education
+* ✔️ Campaign Finance
 
 ==✅ Bills Signed into Law==
 🧾 HB 1611 – State Hiring Reform
